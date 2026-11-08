@@ -92,3 +92,4 @@ if __name__ == "__main__":
     print(f"Distância entre IDs 5 e 45: {distancia:.1f} m")
     print(f"Cobertura da demanda 5 pelo candidato 45: {matriz[i][j]}")
     print(f"Total de valores 1: {sum(sum(linha) for linha in matriz)}")
+    print(f"Cobertura da demanda 5 pelo candidato 45: {matriz}")
