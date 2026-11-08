@@ -78,7 +78,7 @@ A organização proposta busca facilitar a manutenção do código e a implement
 
 **Pull Request:** [preencher]
 
-## Etapa 2.3: Construção da Matriz Binária de Cobertura
+## Etapa 2.2: Implementação do Módulo de Leitura dos Dados
 
 **Data:** [preencher]
 
@@ -86,40 +86,42 @@ A organização proposta busca facilitar a manutenção do código e a implement
 
 ### Objetivo
 
-Implementar o procedimento de cálculo das distâncias geográficas e a construção da matriz binária de cobertura para o problema MCLP aplicado ao DE-NI.
+Desenvolver o módulo responsável pela leitura e organização dos registros da instância de Nova Iguaçu, preparando os dados para utilização nos algoritmos de otimização do DE-NI.
 
 ### Desenvolvimento
 
-Foi desenvolvido o módulo `cobertura.py`, utilizando Python 3.12 e a biblioteca matemática padrão da linguagem.
+Foi desenvolvido o módulo `dados.py`, utilizando Python 3.12 e bibliotecas padrão da linguagem.
 
-O cálculo das distâncias geográficas foi implementado por meio da fórmula de Haversine, considerando as coordenadas de latitude e longitude dos pontos cadastrados e um raio terrestre aproximado de 6.371.000 metros.
+A implementação permite interpretar os registros do arquivo CSV e organizar suas informações em objetos da classe `Ponto`.
 
-A matriz de cobertura foi construída a partir da comparação da distância entre cada ponto de demanda e cada local candidato com um raio máximo de atendimento. O elemento da matriz recebe valor 1 quando a distância é menor ou igual ao raio e 0 caso contrário.
+Os atributos representam a identificação, a localização geográfica, o impacto, a criticidade e o custo de instalação de cada local cadastrado.
 
-Nesta implementação inicial, os 88 pontos cadastrados foram utilizados simultaneamente como pontos de demanda e locais candidatos.
+O módulo também inclui verificações básicas de integridade dos registros, como identificação de campos ausentes, identificadores duplicados e valores numéricos inválidos.
+
+### Instância utilizada
+
+Foi utilizado o arquivo `dataset_mclp_DENI_OFC - dataset.csv`, contendo 88 pontos cadastrados na instância do projeto.
 
 ### Execução
 
-Foi utilizado um raio hipotético de 500 metros, exclusivamente para demonstrar o funcionamento da rotina.
+**Comando utilizado:** `py -3.12 -m de_ni.dados`
 
-**Dimensões da matriz:** [preencher]
-
-**Resultado observado:** [preencher]
+**Resultado observado:** [preencher após execução]
 
 ### Limitações
 
-A cobertura representa uma relação de proximidade geográfica e não uma simulação hidráulica do sistema de drenagem.
+Nesta etapa, foi implementada apenas a leitura e a organização dos dados. Ainda não foram desenvolvidos os procedimentos de cálculo das distâncias geográficas, construção da matriz binária de cobertura ou otimização das soluções.
 
-O raio de cobertura definitivo ainda deverá ser fundamentado e definido para os experimentos. A consistência geográfica dos registros também será analisada antes da avaliação final dos métodos.
+Os testes automatizados serão realizados em uma etapa posterior.
 
 ### Controle de versão
 
-**Branch:** feat/matriz-cobertura
+**Branch:** feat/leitura-dataset
 
 **Commit:** [preencher]
 
 **Pull Request:** [preencher]
 
-### Resultado
+### Resultado da atividade
 
-[Registrar após a execução e a revisão do código.]
+[Registrar o resultado após a execução e a integração do código.]
