@@ -77,3 +77,49 @@ A organização proposta busca facilitar a manutenção do código e a implement
 **Commit:** [preencher]
 
 **Pull Request:** [preencher]
+
+## Etapa 2.3: Construção da Matriz Binária de Cobertura
+
+**Data:** [preencher]
+
+**Responsáveis:** [preencher]
+
+### Objetivo
+
+Implementar o procedimento de cálculo das distâncias geográficas e a construção da matriz binária de cobertura para o problema MCLP aplicado ao DE-NI.
+
+### Desenvolvimento
+
+Foi desenvolvido o módulo `cobertura.py`, utilizando Python 3.12 e a biblioteca matemática padrão da linguagem.
+
+O cálculo das distâncias geográficas foi implementado por meio da fórmula de Haversine, considerando as coordenadas de latitude e longitude dos pontos cadastrados e um raio terrestre aproximado de 6.371.000 metros.
+
+A matriz de cobertura foi construída a partir da comparação da distância entre cada ponto de demanda e cada local candidato com um raio máximo de atendimento. O elemento da matriz recebe valor 1 quando a distância é menor ou igual ao raio e 0 caso contrário.
+
+Nesta implementação inicial, os 88 pontos cadastrados foram utilizados simultaneamente como pontos de demanda e locais candidatos.
+
+### Execução
+
+Foi utilizado um raio hipotético de 500 metros, exclusivamente para demonstrar o funcionamento da rotina.
+
+**Dimensões da matriz:** [preencher]
+
+**Resultado observado:** [preencher]
+
+### Limitações
+
+A cobertura representa uma relação de proximidade geográfica e não uma simulação hidráulica do sistema de drenagem.
+
+O raio de cobertura definitivo ainda deverá ser fundamentado e definido para os experimentos. A consistência geográfica dos registros também será analisada antes da avaliação final dos métodos.
+
+### Controle de versão
+
+**Branch:** feat/matriz-cobertura
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultado
+
+[Registrar após a execução e a revisão do código.]
