@@ -77,3 +77,51 @@ A organização proposta busca facilitar a manutenção do código e a implement
 **Commit:** [preencher]
 
 **Pull Request:** [preencher]
+
+## Etapa 2.2: Implementação do Módulo de Leitura dos Dados
+
+**Data:** [preencher]
+
+**Responsáveis:** [preencher]
+
+### Objetivo
+
+Desenvolver o módulo responsável pela leitura e organização dos registros da instância de Nova Iguaçu, preparando os dados para utilização nos algoritmos de otimização do DE-NI.
+
+### Desenvolvimento
+
+Foi desenvolvido o módulo `dados.py`, utilizando Python 3.12 e bibliotecas padrão da linguagem.
+
+A implementação permite interpretar os registros do arquivo CSV e organizar suas informações em objetos da classe `Ponto`.
+
+Os atributos representam a identificação, a localização geográfica, o impacto, a criticidade e o custo de instalação de cada local cadastrado.
+
+O módulo também inclui verificações básicas de integridade dos registros, como identificação de campos ausentes, identificadores duplicados e valores numéricos inválidos.
+
+### Instância utilizada
+
+Foi utilizado o arquivo `dataset_mclp_DENI_OFC - dataset.csv`, contendo 88 pontos cadastrados na instância do projeto.
+
+### Execução
+
+**Comando utilizado:** `py -3.12 -m de_ni.dados`
+
+**Resultado observado:** [preencher após execução]
+
+### Limitações
+
+Nesta etapa, foi implementada apenas a leitura e a organização dos dados. Ainda não foram desenvolvidos os procedimentos de cálculo das distâncias geográficas, construção da matriz binária de cobertura ou otimização das soluções.
+
+Os testes automatizados serão realizados em uma etapa posterior.
+
+### Controle de versão
+
+**Branch:** feat/leitura-dataset
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultado da atividade
+
+[Registrar o resultado após a execução e a integração do código.]
