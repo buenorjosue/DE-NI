@@ -125,3 +125,51 @@ Os testes automatizados serão realizados em uma etapa posterior.
 ### Resultado da atividade
 
 [Registrar o resultado após a execução e a integração do código.]
+
+## Etapa 2.4: Implementação da Função Objetivo do MCLP
+
+**Data:** [preencher]
+
+**Responsáveis:** [preencher]
+
+### Objetivo
+
+Implementar o procedimento de avaliação de soluções do Problema de Máxima Cobertura, considerando a importância dos pontos de demanda e evitando a contabilização repetida de demandas atendidas por múltiplas instalações.
+
+### Desenvolvimento
+
+Foi desenvolvido o módulo `avaliacao.py`, utilizando Python 3.12 e os módulos de leitura de dados e cobertura implementados nas etapas anteriores.
+
+A função de avaliação recebe os pontos de demanda, os locais candidatos, a matriz binária de cobertura e o conjunto de candidatos selecionados.
+
+O benefício de uma solução é calculado pela soma dos pesos das demandas cobertas, sendo o peso de cada demanda definido como o produto entre seus indicadores de impacto e criticidade.
+
+A implementação utiliza uma variável lógica para identificar se determinada demanda está coberta por pelo menos uma instalação selecionada. Ao encontrar a primeira instalação que cobre a demanda, a busca é interrompida, e seu peso é adicionado uma única vez ao benefício total.
+
+### Execução
+
+Foi utilizado o dataset `dataset_deni.csv`, com 88 registros, e o raio ilustrativo de 500 metros adotado na atividade anterior.
+
+Foram consideradas diferentes combinações de instalações para observar o comportamento da função objetivo, especialmente em situações de sobreposição de cobertura.
+
+**Resultados observados:** [preencher após a execução]
+
+### Limitações
+
+Nesta etapa, foi implementada somente a avaliação de soluções previamente definidas.
+
+Ainda não foram implementados os procedimentos responsáveis por construir, modificar ou otimizar soluções.
+
+A quantidade de instalações selecionadas e os parâmetros definitivos serão tratados nas próximas etapas da modelagem e dos experimentos.
+
+### Controle de versão
+
+**Branch:** feat/avaliacao-mclp
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultado
+
+[Registrar após a execução e revisão do módulo.]
