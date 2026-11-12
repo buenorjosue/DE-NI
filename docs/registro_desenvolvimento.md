@@ -173,3 +173,80 @@ A quantidade de instalações selecionadas e os parâmetros definitivos serão t
 ### Resultado
 
 [Registrar após a execução e revisão do módulo.]
+## Etapa 2.5: Implementação da Construção Gulosa Randomizada e Adaptativa
+
+**Data:** [preencher]
+
+**Responsáveis:** [preencher]
+
+### Objetivo
+
+Implementar a fase construtiva da metaheurística GRASP para o Problema de Máxima Cobertura, selecionando exatamente p locais candidatos de acordo com o ganho marginal de cobertura ponderada.
+
+### Desenvolvimento
+
+Foi desenvolvido o módulo `construcao.py` em Python 3.12, reutilizando os módulos de leitura dos dados, matriz de cobertura e avaliação das soluções.
+
+O procedimento inicia com um conjunto vazio de instalações selecionadas e todas as demandas marcadas como não cobertas.
+
+A cada iteração, o algoritmo calcula o ganho marginal dos candidatos ainda disponíveis, considerando exclusivamente as demandas que permanecem descobertas.
+
+A partir dos ganhos mínimo e máximo, é calculado o limiar da Lista Restrita de Candidatos (LRC), utilizando a expressão:
+
+T = g_min + alpha × (g_max - g_min)
+
+Um candidato é selecionado aleatoriamente, com distribuição uniforme, entre os integrantes da LRC.
+
+Após cada seleção, as demandas cobertas são atualizadas e os ganhos dos candidatos restantes são recalculados, caracterizando o comportamento adaptativo da construção.
+
+O procedimento é encerrado quando exatamente p candidatos distintos são selecionados.
+
+### Convenção do parâmetro alpha
+
+Foi adotada a interpretação matemática correspondente à fórmula do pseudocódigo.
+
+Com alpha igual a zero, todos os candidatos disponíveis participam da LRC. Com alpha igual a um, somente os candidatos com ganho máximo participam, incluindo possíveis empates.
+
+Essa definição foi documentada para resolver a divergência entre a fórmula e a explicação textual apresentada no material prático de referência.
+
+### Reprodutibilidade
+
+A implementação utiliza um gerador de números pseudoaleatórios que pode receber uma semente previamente definida.
+
+O gerador é recebido como parâmetro pela função construtiva, permitindo sua reutilização em sucessivas construções sem reinicialização indevida.
+
+### Execução inicial
+
+Instância utilizada: `dataset_deni.csv`
+
+Número de pontos: 88
+
+Parâmetros demonstrativos:
+- p = 10
+- alpha = 0,5
+- raio de cobertura = 500 metros
+- semente = 42
+
+**Solução obtida:** [preencher após a execução]
+
+**Benefício ponderado:** [preencher após a execução]
+
+### Limitações
+
+A etapa contempla somente a construção de uma solução inicial, sem aplicação de busca local ou repetição multistart.
+
+Os parâmetros apresentados foram utilizados para demonstração do funcionamento e não constituem valores definitivos calibrados.
+
+As rotinas de testes automatizados e a avaliação experimental sistemática serão realizadas posteriormente.
+
+### Controle de versão
+
+**Branch:** feat/construcao-grasp
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultado da atividade
+
+[Preencher após a execução e revisão do código.]
