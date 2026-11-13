@@ -484,3 +484,96 @@ A matriz de cobertura utilizada representa proximidade espacial e não simulaç�
 ### Resultado da atividade
 
 [Registrar após execução, revisão e integração do código.]
+
+## Etapa 2.10: Implementação do ILS Completo
+
+**Data:** [preencher]
+
+**Responsáveis:** [preencher]
+
+### Objetivo
+
+Implementar a metaheurística Iterated Local Search (ILS) para o Problema de Máxima Cobertura, integrando construção inicial, busca local, perturbação aleatória e critério de aceitação estrita.
+
+### Desenvolvimento
+
+Foi desenvolvido o módulo `ils.py` em Python 3.12, reutilizando os módulos existentes do projeto DE-NI.
+
+O procedimento inicia com a construção de uma solução gulosa randomizada e adaptativa, seguida pela aplicação de uma estratégia de busca local.
+
+A solução melhorada é armazenada como solução corrente e melhor solução conhecida.
+
+Em cada iteração, o algoritmo realiza uma perturbação da solução corrente, removendo aleatoriamente q instalações selecionadas e inserindo q candidatos ainda não selecionados.
+
+Os sorteios são realizados sem reposição, preservando a quantidade total de instalações e evitando repetições dentro dos conjuntos de remoção e inserção.
+
+Após a perturbação, é aplicada novamente a estratégia de busca local escolhida.
+
+O benefício da solução candidata é calculado pela função objetivo do MCLP.
+
+A solução candidata somente é aceita como nova solução corrente quando apresenta benefício estritamente superior ao da solução corrente anterior.
+
+A melhor solução encontrada durante a execução é armazenada separadamente, conforme o pseudocódigo de referência.
+
+### Controle da aleatoriedade
+
+O gerador pseudoaleatório é inicializado uma única vez no início de cada execução.
+
+O mesmo gerador é utilizado na construção inicial e nas perturbações subsequentes.
+
+Os candidatos utilizados nos sorteios são organizados previamente por identificador, contribuindo para a reprodutibilidade das execuções.
+
+### Estratégias de busca local
+
+O ILS permite utilizar First Improvement, Best Improvement ou 2-Swap, selecionando uma estratégia por execução.
+
+A comparação sistemática entre essas estratégias será realizada na etapa experimental.
+
+### Execução inicial
+
+**Dataset:** dataset_deni.csv
+
+**Número de pontos:** 88
+
+**Parâmetros demonstrativos:**
+- p = 10
+- alpha = 0,5
+- q = 2
+- max_iteracoes = 5
+- tipo_busca = First Improvement
+- semente = 42
+- raio de cobertura = 500 metros
+
+**Benefício após construção inicial:** [preencher]
+
+**Benefício após busca local inicial:** [preencher]
+
+**Melhor benefício final do ILS:** [preencher]
+
+**Melhor solução:** [preencher]
+
+**Número de soluções candidatas aceitas:** [preencher]
+
+### Limitações
+
+A implementação adota o critério de aceitação estrita apresentado no pseudocódigo do TCC.
+
+Os parâmetros utilizados possuem caráter demonstrativo e ainda serão submetidos à calibração.
+
+O procedimento não garante a obtenção do ótimo global do MCLP.
+
+A avaliação sistemática do tempo computacional, os experimentos com diferentes sementes e os testes automatizados serão realizados posteriormente.
+
+A matriz de cobertura representa proximidade espacial, não uma simulação hidráulica.
+
+### Controle de versão
+
+**Branch:** feat/ils-completo
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultado da atividade
+
+[Registrar após execução, revisão e integração do código.]
