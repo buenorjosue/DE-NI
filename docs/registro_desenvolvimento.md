@@ -322,3 +322,165 @@ Os testes automatizados e a avaliação experimental sistemática serão realiza
 ### Resultado da atividade
 
 [Registrar após a execução e revisão do código.]
+
+## Etapa 2.8: Implementação da Busca Local 2-Swap
+
+**Data:** [preencher]
+
+**Responsáveis:** [preencher]
+
+### Objetivo
+
+Implementar o procedimento de busca local 2-Swap, utilizando a substituição simultânea de duas instalações selecionadas por dois candidatos não selecionados, com o objetivo de aumentar o benefício ponderado de cobertura do MCLP.
+
+### Desenvolvimento
+
+Foi adicionada ao módulo `busca_local.py` a função `dois_swap()`, desenvolvida em Python 3.12 e integrada aos módulos de construção de soluções e avaliação do MCLP.
+
+O procedimento recebe uma solução inicial e examina combinações de dois candidatos selecionados e dois candidatos não selecionados.
+
+Para cada combinação, uma solução vizinha é construída com a remoção simultânea das duas instalações selecionadas e a inserção dos dois novos candidatos.
+
+A solução vizinha é avaliada por meio da função objetivo previamente implementada.
+
+Quando a primeira troca dupla com melhoria estrita é identificada, a substituição é aceita e a busca reinicia a exploração da vizinhança.
+
+O procedimento termina quando nenhuma troca dupla consegue aumentar o benefício da solução atual.
+
+### Ordem de exploração
+
+Foram utilizadas combinações de pares distintos, geradas pela função `combinations` da biblioteca padrão do Python.
+
+Os candidatos são percorridos em ordem crescente de identificadores, estabelecendo uma ordem determinística de exploração.
+
+### Custo computacional
+
+Para uma instância com p instalações selecionadas entre n candidatos, a quantidade de vizinhos 2-Swap é dada por:
+
+C(p, 2) × C(n-p, 2)
+
+Na configuração demonstrativa com 88 candidatos e p igual a 10, uma rodada completa possui 135.135 soluções vizinhas possíveis.
+
+A implementação utiliza a avaliação completa de cada solução vizinha, podendo apresentar custo computacional superior ao das buscas locais 1-Swap.
+
+### Execução inicial
+
+**Dataset:** dataset_deni.csv
+
+**Número de pontos:** 88
+
+**Parâmetros demonstrativos:**
+- p = 10
+- alpha = 0,5
+- raio de cobertura = 500 metros
+- semente da construção = 42
+
+**Benefício inicial:** [preencher]
+
+**Benefício final:** [preencher]
+
+**Trocas aceitas:** [preencher]
+
+**Solução final:** [preencher]
+
+### Limitações
+
+O procedimento encontra um ótimo local em relação à vizinhança 2-Swap, sem garantia de obtenção do ótimo global.
+
+A implementação utiliza a estratégia de primeira melhoria estrita prevista no pseudocódigo de referência.
+
+Os parâmetros adotados possuem caráter demonstrativo e ainda serão submetidos à calibração.
+
+Os testes automatizados e a avaliação experimental sistemática serão realizados em etapas posteriores.
+
+### Controle de versão
+
+**Branch:** feat/2-swap
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultado da atividade
+
+[Registrar após a execução, revisão e integração do código.]
+
+## Etapa 2.9: Implementação do GRASP Completo
+
+**Data:** [preencher]
+
+**Responsáveis:** [preencher]
+
+### Objetivo
+
+Implementar a metaheurística GRASP completa para o Problema de Máxima Cobertura, integrando a construção gulosa randomizada e adaptativa às estratégias de busca local desenvolvidas anteriormente.
+
+### Desenvolvimento
+
+Foi desenvolvido o módulo `grasp.py` em Python 3.12.
+
+A implementação utiliza os módulos de leitura dos dados, construção da matriz de cobertura, avaliação das soluções, construção gulosa randomizada e adaptativa e busca local.
+
+O GRASP executa um número predeterminado de iterações. Em cada iteração, uma nova solução é construída a partir de um conjunto inicialmente vazio de instalações selecionadas.
+
+Após a construção, é aplicada uma das estratégias de busca local disponíveis: First Improvement, Best Improvement ou 2-Swap.
+
+A solução melhorada é avaliada pela função objetivo do MCLP. Quando seu benefício é estritamente superior ao melhor benefício registrado, a solução global é atualizada.
+
+Após a execução de todas as iterações, o procedimento retorna a melhor solução encontrada e seu benefício ponderado de cobertura.
+
+### Controle da aleatoriedade
+
+O gerador pseudoaleatório é inicializado uma única vez no início de cada execução do GRASP.
+
+O mesmo gerador é reutilizado nas construções posteriores, sem reinicialização a cada iteração.
+
+Esse procedimento permite explorar diferentes construções e reproduzir as execuções mediante a utilização dos mesmos dados, parâmetros e semente.
+
+### Estratégias de busca local
+
+O GRASP permite selecionar uma estratégia de busca local por execução.
+
+As opções implementadas são First Improvement, Best Improvement e 2-Swap.
+
+A comparação sistemática dessas estratégias será realizada na fase experimental.
+
+### Execução inicial
+
+**Dataset:** dataset_deni.csv
+
+**Número de pontos:** 88
+
+**Parâmetros demonstrativos:**
+- p = 10
+- alpha = 0,5
+- raio de cobertura = 500 metros
+- max_iteracoes = 5
+- tipo_busca = First Improvement
+- semente = 42
+
+**Melhor solução obtida:** [preencher após execução]
+
+**Melhor benefício:** [preencher após execução]
+
+### Limitações
+
+A implementação contempla o procedimento GRASP completo com número fixo de iterações e seleção de uma estratégia de busca local.
+
+Os parâmetros utilizados são demonstrativos e ainda não foram submetidos à calibração.
+
+A análise do tempo computacional, a execução com diferentes sementes, os testes automatizados e a comparação sistemática das estratégias serão realizados posteriormente.
+
+A matriz de cobertura utilizada representa proximidade espacial e não simulação hidráulica.
+
+### Controle de versão
+
+**Branch:** feat/grasp-completo
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultado da atividade
+
+[Registrar após execução, revisão e integração do código.]
