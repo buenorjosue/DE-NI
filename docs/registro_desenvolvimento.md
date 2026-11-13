@@ -322,3 +322,77 @@ Os testes automatizados e a avaliação experimental sistemática serão realiza
 ### Resultado da atividade
 
 [Registrar após a execução e revisão do código.]
+
+## Etapa 2.7: Implementação da Busca Local Best Improvement
+
+**Data:** 13/11/2026
+
+**Responsáveis:** [preencher]
+
+### Objetivo
+
+Implementar a busca local Best Improvement utilizando a vizinhança 1-Swap, com o objetivo de melhorar soluções do Problema de Máxima Cobertura por meio da seleção da melhor substituição disponível em cada rodada.
+
+### Desenvolvimento
+
+Foi adicionada ao módulo `busca_local.py` a função `best_improvement()`, desenvolvida em Python 3.12 e integrada à função de avaliação do MCLP implementada anteriormente.
+
+O procedimento recebe uma solução inicial contendo p instalações e examina todas as substituições possíveis entre candidatos selecionados e não selecionados.
+
+Para cada substituição, é construída uma solução vizinha e calculado seu benefício ponderado de cobertura.
+
+Durante a rodada, são armazenados a melhor solução vizinha encontrada e seu respectivo benefício. A solução atual permanece inalterada durante a exploração da vizinhança.
+
+Ao término da rodada, a melhor substituição é aceita somente se apresentar benefício estritamente superior ao da solução atual.
+
+O procedimento é repetido até que nenhuma troca 1-Swap consiga melhorar a função objetivo.
+
+### Ordem de exploração e desempate
+
+Os candidatos selecionados e não selecionados são percorridos em ordem crescente de seus identificadores.
+
+Quando duas substituições apresentam o mesmo melhor benefício, é mantida a primeira encontrada, conforme o critério de comparação estrita utilizado no pseudocódigo.
+
+### Comparação inicial com First Improvement
+
+Foi prevista uma execução demonstrativa utilizando a mesma solução inicial para os dois métodos, permitindo observar as diferenças em suas estratégias de exploração da vizinhança.
+
+**Dataset:** dataset_deni.csv
+
+**Pontos:** 88
+
+**Parâmetros demonstrativos:**
+- p = 10
+- alpha = 0,5
+- raio de cobertura = 500 metros
+- semente da construção = 42
+
+**Benefício inicial:** [preencher após execução]
+
+**Benefício final First Improvement:** [preencher]
+
+**Benefício final Best Improvement:** [preencher]
+
+**Quantidade de melhorias aceitas:** [preencher]
+
+### Limitações
+
+A implementação utiliza exclusivamente a vizinhança 1-Swap e não garante a obtenção do ótimo global.
+
+A avaliação integral de cada solução vizinha poderá representar um custo computacional relevante, que será analisado na fase experimental.
+
+Os parâmetros utilizados nesta execução possuem caráter demonstrativo e ainda serão submetidos à calibração.
+
+Os testes automatizados permanecem reservados para uma etapa posterior.
+
+### Controle de versão
+
+**Branch:** feat/best-improvement
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultado da atividade
+
+[Preencher após execução, revisão e integração do código.]
