@@ -250,3 +250,75 @@ As rotinas de testes automatizados e a avaliação experimental sistemática ser
 ### Resultado da atividade
 
 [Preencher após a execução e revisão do código.]
+
+## Etapa 2.6: Implementação da Busca Local First Improvement
+
+**Data:** [preencher]
+
+**Responsáveis:** [preencher]
+
+### Objetivo
+
+Implementar o procedimento de busca local First Improvement, utilizando a vizinhança 1-Swap para melhorar soluções iniciais do Problema de Máxima Cobertura.
+
+### Desenvolvimento
+
+Foi desenvolvido o módulo `busca_local.py`, utilizando Python 3.12 e os módulos previamente implementados no projeto DE-NI.
+
+O procedimento recebe uma solução inicial composta por um conjunto de locais candidatos e calcula seu benefício ponderado por meio da função de avaliação do MCLP.
+
+A busca local examina soluções vizinhas obtidas pela remoção de uma instalação selecionada e inserção de outra instalação ainda não selecionada, preservando a cardinalidade da solução.
+
+Cada solução vizinha é avaliada utilizando a função objetivo previamente implementada.
+
+Quando uma troca produz benefício estritamente superior ao da solução atual, a substituição é aceita e o procedimento reinicia a busca a partir da nova solução.
+
+A execução termina quando nenhuma substituição individual da vizinhança 1-Swap consegue melhorar o benefício.
+
+### Ordem de exploração
+
+Foi adotada a ordem crescente dos identificadores dos candidatos, tanto para os locais removidos quanto para os locais inseridos.
+
+Essa decisão estabelece uma ordem determinística de avaliação dos movimentos e facilita a reprodução das execuções.
+
+### Execução inicial
+
+**Dataset:** dataset_deni.csv
+
+**Quantidade de pontos:** 88
+
+**Parâmetros demonstrativos:**
+- p = 10
+- alpha = 0,5
+- raio de cobertura = 500 metros
+- semente da construção = 42
+
+**Benefício inicial observado:** [preencher]
+
+**Benefício final observado:** [preencher]
+
+**Quantidade de trocas aceitas:** [preencher]
+
+**Solução final:** [preencher]
+
+### Limitações
+
+A implementação considera exclusivamente a vizinhança 1-Swap e aceita a primeira troca que melhora estritamente a função objetivo.
+
+O procedimento encontra um ótimo local em relação à vizinhança utilizada, não havendo garantia de obtenção do ótimo global.
+
+Os parâmetros utilizados nesta execução possuem caráter demonstrativo e ainda não foram submetidos a calibração.
+
+Os testes automatizados e a avaliação experimental sistemática serão realizados posteriormente.
+
+### Controle de versão
+
+**Branch:** feat/first-improvement
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultado da atividade
+
+[Registrar após a execução e revisão do código.]
