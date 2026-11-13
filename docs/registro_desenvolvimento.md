@@ -323,43 +323,51 @@ Os testes automatizados e a avaliação experimental sistemática serão realiza
 
 [Registrar após a execução e revisão do código.]
 
-## Etapa 2.7: Implementação da Busca Local Best Improvement
+## Etapa 2.8: Implementação da Busca Local 2-Swap
 
-**Data:** 13/11/2026
+**Data:** [preencher]
 
 **Responsáveis:** [preencher]
 
 ### Objetivo
 
-Implementar a busca local Best Improvement utilizando a vizinhança 1-Swap, com o objetivo de melhorar soluções do Problema de Máxima Cobertura por meio da seleção da melhor substituição disponível em cada rodada.
+Implementar o procedimento de busca local 2-Swap, utilizando a substituição simultânea de duas instalações selecionadas por dois candidatos não selecionados, com o objetivo de aumentar o benefício ponderado de cobertura do MCLP.
 
 ### Desenvolvimento
 
-Foi adicionada ao módulo `busca_local.py` a função `best_improvement()`, desenvolvida em Python 3.12 e integrada à função de avaliação do MCLP implementada anteriormente.
+Foi adicionada ao módulo `busca_local.py` a função `dois_swap()`, desenvolvida em Python 3.12 e integrada aos módulos de construção de soluções e avaliação do MCLP.
 
-O procedimento recebe uma solução inicial contendo p instalações e examina todas as substituições possíveis entre candidatos selecionados e não selecionados.
+O procedimento recebe uma solução inicial e examina combinações de dois candidatos selecionados e dois candidatos não selecionados.
 
-Para cada substituição, é construída uma solução vizinha e calculado seu benefício ponderado de cobertura.
+Para cada combinação, uma solução vizinha é construída com a remoção simultânea das duas instalações selecionadas e a inserção dos dois novos candidatos.
 
-Durante a rodada, são armazenados a melhor solução vizinha encontrada e seu respectivo benefício. A solução atual permanece inalterada durante a exploração da vizinhança.
+A solução vizinha é avaliada por meio da função objetivo previamente implementada.
 
-Ao término da rodada, a melhor substituição é aceita somente se apresentar benefício estritamente superior ao da solução atual.
+Quando a primeira troca dupla com melhoria estrita é identificada, a substituição é aceita e a busca reinicia a exploração da vizinhança.
 
-O procedimento é repetido até que nenhuma troca 1-Swap consiga melhorar a função objetivo.
+O procedimento termina quando nenhuma troca dupla consegue aumentar o benefício da solução atual.
 
-### Ordem de exploração e desempate
+### Ordem de exploração
 
-Os candidatos selecionados e não selecionados são percorridos em ordem crescente de seus identificadores.
+Foram utilizadas combinações de pares distintos, geradas pela função `combinations` da biblioteca padrão do Python.
 
-Quando duas substituições apresentam o mesmo melhor benefício, é mantida a primeira encontrada, conforme o critério de comparação estrita utilizado no pseudocódigo.
+Os candidatos são percorridos em ordem crescente de identificadores, estabelecendo uma ordem determinística de exploração.
 
-### Comparação inicial com First Improvement
+### Custo computacional
 
-Foi prevista uma execução demonstrativa utilizando a mesma solução inicial para os dois métodos, permitindo observar as diferenças em suas estratégias de exploração da vizinhança.
+Para uma instância com p instalações selecionadas entre n candidatos, a quantidade de vizinhos 2-Swap é dada por:
+
+C(p, 2) × C(n-p, 2)
+
+Na configuração demonstrativa com 88 candidatos e p igual a 10, uma rodada completa possui 135.135 soluções vizinhas possíveis.
+
+A implementação utiliza a avaliação completa de cada solução vizinha, podendo apresentar custo computacional superior ao das buscas locais 1-Swap.
+
+### Execução inicial
 
 **Dataset:** dataset_deni.csv
 
-**Pontos:** 88
+**Número de pontos:** 88
 
 **Parâmetros demonstrativos:**
 - p = 10
@@ -367,27 +375,27 @@ Foi prevista uma execução demonstrativa utilizando a mesma solução inicial p
 - raio de cobertura = 500 metros
 - semente da construção = 42
 
-**Benefício inicial:** [preencher após execução]
+**Benefício inicial:** [preencher]
 
-**Benefício final First Improvement:** [preencher]
+**Benefício final:** [preencher]
 
-**Benefício final Best Improvement:** [preencher]
+**Trocas aceitas:** [preencher]
 
-**Quantidade de melhorias aceitas:** [preencher]
+**Solução final:** [preencher]
 
 ### Limitações
 
-A implementação utiliza exclusivamente a vizinhança 1-Swap e não garante a obtenção do ótimo global.
+O procedimento encontra um ótimo local em relação à vizinhança 2-Swap, sem garantia de obtenção do ótimo global.
 
-A avaliação integral de cada solução vizinha poderá representar um custo computacional relevante, que será analisado na fase experimental.
+A implementação utiliza a estratégia de primeira melhoria estrita prevista no pseudocódigo de referência.
 
-Os parâmetros utilizados nesta execução possuem caráter demonstrativo e ainda serão submetidos à calibração.
+Os parâmetros adotados possuem caráter demonstrativo e ainda serão submetidos à calibração.
 
-Os testes automatizados permanecem reservados para uma etapa posterior.
+Os testes automatizados e a avaliação experimental sistemática serão realizados em etapas posteriores.
 
 ### Controle de versão
 
-**Branch:** feat/best-improvement
+**Branch:** feat/2-swap
 
 **Commit:** [preencher]
 
@@ -395,4 +403,177 @@ Os testes automatizados permanecem reservados para uma etapa posterior.
 
 ### Resultado da atividade
 
-[Preencher após execução, revisão e integração do código.]
+[Registrar após a execução, revisão e integração do código.]
+
+## Etapa 2.9: Implementação do GRASP Completo
+
+**Data:** [preencher]
+
+**Responsáveis:** [preencher]
+
+### Objetivo
+
+Implementar a metaheurística GRASP completa para o Problema de Máxima Cobertura, integrando a construção gulosa randomizada e adaptativa às estratégias de busca local desenvolvidas anteriormente.
+
+### Desenvolvimento
+
+Foi desenvolvido o módulo `grasp.py` em Python 3.12.
+
+A implementação utiliza os módulos de leitura dos dados, construção da matriz de cobertura, avaliação das soluções, construção gulosa randomizada e adaptativa e busca local.
+
+O GRASP executa um número predeterminado de iterações. Em cada iteração, uma nova solução é construída a partir de um conjunto inicialmente vazio de instalações selecionadas.
+
+Após a construção, é aplicada uma das estratégias de busca local disponíveis: First Improvement, Best Improvement ou 2-Swap.
+
+A solução melhorada é avaliada pela função objetivo do MCLP. Quando seu benefício é estritamente superior ao melhor benefício registrado, a solução global é atualizada.
+
+Após a execução de todas as iterações, o procedimento retorna a melhor solução encontrada e seu benefício ponderado de cobertura.
+
+### Controle da aleatoriedade
+
+O gerador pseudoaleatório é inicializado uma única vez no início de cada execução do GRASP.
+
+O mesmo gerador é reutilizado nas construções posteriores, sem reinicialização a cada iteração.
+
+Esse procedimento permite explorar diferentes construções e reproduzir as execuções mediante a utilização dos mesmos dados, parâmetros e semente.
+
+### Estratégias de busca local
+
+O GRASP permite selecionar uma estratégia de busca local por execução.
+
+As opções implementadas são First Improvement, Best Improvement e 2-Swap.
+
+A comparação sistemática dessas estratégias será realizada na fase experimental.
+
+### Execução inicial
+
+**Dataset:** dataset_deni.csv
+
+**Número de pontos:** 88
+
+**Parâmetros demonstrativos:**
+- p = 10
+- alpha = 0,5
+- raio de cobertura = 500 metros
+- max_iteracoes = 5
+- tipo_busca = First Improvement
+- semente = 42
+
+**Melhor solução obtida:** [preencher após execução]
+
+**Melhor benefício:** [preencher após execução]
+
+### Limitações
+
+A implementação contempla o procedimento GRASP completo com número fixo de iterações e seleção de uma estratégia de busca local.
+
+Os parâmetros utilizados são demonstrativos e ainda não foram submetidos à calibração.
+
+A análise do tempo computacional, a execução com diferentes sementes, os testes automatizados e a comparação sistemática das estratégias serão realizados posteriormente.
+
+A matriz de cobertura utilizada representa proximidade espacial e não simulação hidráulica.
+
+### Controle de versão
+
+**Branch:** feat/grasp-completo
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultado da atividade
+
+[Registrar após execução, revisão e integração do código.]
+
+## Etapa 2.10: Implementação do ILS Completo
+
+**Data:** [preencher]
+
+**Responsáveis:** [preencher]
+
+### Objetivo
+
+Implementar a metaheurística Iterated Local Search (ILS) para o Problema de Máxima Cobertura, integrando construção inicial, busca local, perturbação aleatória e critério de aceitação estrita.
+
+### Desenvolvimento
+
+Foi desenvolvido o módulo `ils.py` em Python 3.12, reutilizando os módulos existentes do projeto DE-NI.
+
+O procedimento inicia com a construção de uma solução gulosa randomizada e adaptativa, seguida pela aplicação de uma estratégia de busca local.
+
+A solução melhorada é armazenada como solução corrente e melhor solução conhecida.
+
+Em cada iteração, o algoritmo realiza uma perturbação da solução corrente, removendo aleatoriamente q instalações selecionadas e inserindo q candidatos ainda não selecionados.
+
+Os sorteios são realizados sem reposição, preservando a quantidade total de instalações e evitando repetições dentro dos conjuntos de remoção e inserção.
+
+Após a perturbação, é aplicada novamente a estratégia de busca local escolhida.
+
+O benefício da solução candidata é calculado pela função objetivo do MCLP.
+
+A solução candidata somente é aceita como nova solução corrente quando apresenta benefício estritamente superior ao da solução corrente anterior.
+
+A melhor solução encontrada durante a execução é armazenada separadamente, conforme o pseudocódigo de referência.
+
+### Controle da aleatoriedade
+
+O gerador pseudoaleatório é inicializado uma única vez no início de cada execução.
+
+O mesmo gerador é utilizado na construção inicial e nas perturbações subsequentes.
+
+Os candidatos utilizados nos sorteios são organizados previamente por identificador, contribuindo para a reprodutibilidade das execuções.
+
+### Estratégias de busca local
+
+O ILS permite utilizar First Improvement, Best Improvement ou 2-Swap, selecionando uma estratégia por execução.
+
+A comparação sistemática entre essas estratégias será realizada na etapa experimental.
+
+### Execução inicial
+
+**Dataset:** dataset_deni.csv
+
+**Número de pontos:** 88
+
+**Parâmetros demonstrativos:**
+- p = 10
+- alpha = 0,5
+- q = 2
+- max_iteracoes = 5
+- tipo_busca = First Improvement
+- semente = 42
+- raio de cobertura = 500 metros
+
+**Benefício após construção inicial:** [preencher]
+
+**Benefício após busca local inicial:** [preencher]
+
+**Melhor benefício final do ILS:** [preencher]
+
+**Melhor solução:** [preencher]
+
+**Número de soluções candidatas aceitas:** [preencher]
+
+### Limitações
+
+A implementação adota o critério de aceitação estrita apresentado no pseudocódigo do TCC.
+
+Os parâmetros utilizados possuem caráter demonstrativo e ainda serão submetidos à calibração.
+
+O procedimento não garante a obtenção do ótimo global do MCLP.
+
+A avaliação sistemática do tempo computacional, os experimentos com diferentes sementes e os testes automatizados serão realizados posteriormente.
+
+A matriz de cobertura representa proximidade espacial, não uma simulação hidráulica.
+
+### Controle de versão
+
+**Branch:** feat/ils-completo
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultado da atividade
+
+[Registrar após execução, revisão e integração do código.]
