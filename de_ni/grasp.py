@@ -41,6 +41,7 @@ def executar_grasp(
     melhor_beneficio = Decimal("-Infinity")
 
     for iteracao in range(1, max_iteracoes + 1):
+        
 
         solucao_inicial = construir_solucao(
             demandas,
@@ -50,6 +51,9 @@ def executar_grasp(
             alpha,
             gerador
         )
+
+        print(solucao_inicial)
+        
 
         if tipo_busca == "first":
             solucao_melhorada = first_improvement(
@@ -86,6 +90,8 @@ def executar_grasp(
                 f"melhor global = {melhor_beneficio}"
             )
 
+        print(beneficio_inicial)
+
     return melhor_solucao, melhor_beneficio
 
 
@@ -110,9 +116,9 @@ if __name__ == "__main__":
         matriz=matriz,
         p=10,
         alpha=0.5,
-        max_iteracoes=5,
+        max_iteracoes=100,
         tipo_busca="first",
-        semente=42,
+        semente=11,
         mostrar_passos=True
     )
 
