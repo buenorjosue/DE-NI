@@ -658,3 +658,45 @@ As verificações de otimalidade, a validação definitiva das instâncias e a c
 **Commit:** [preencher]
 
 **Pull Request:** [preencher]
+
+## Etapa 3.3: Validação das Soluções do MCLP
+
+### Objetivo
+
+Implementar um procedimento de validação das soluções produzidas pelas metaheurísticas GRASP e ILS, verificando a viabilidade da seleção de instalações e a consistência dos benefícios calculados.
+
+### Desenvolvimento
+
+Foi desenvolvido o módulo `validacao.py`, responsável por verificar a cardinalidade das soluções, a existência dos candidatos selecionados, a unicidade dos identificadores e a estrutura da matriz binária de cobertura.
+
+O procedimento realiza o recálculo do benefício ponderado por meio da união das demandas cobertas pelas instalações selecionadas, evitando a contabilização duplicada de demandas.
+
+O benefício recalculado é comparado com o valor retornado pelo algoritmo de otimização.
+
+A implementação foi estruturada para atender tanto às instâncias da literatura quanto ao dataset de Nova Iguaçu.
+
+### Delimitação metodológica
+
+O trabalho concentra-se na implementação, calibração e avaliação experimental de procedimentos heurísticos e metaheurísticos aplicados ao Problema de Máxima Cobertura.
+
+Não está prevista a implementação de um método exato de resolução do MCLP.
+
+Os resultados serão analisados considerando a qualidade das soluções encontradas, a cobertura das demandas, o custo de implantação quando aplicável e o tempo computacional.
+
+Não serão atribuídas garantias de otimalidade global às soluções heurísticas sem comprovação independente.
+
+### Limitações
+
+O procedimento verifica a viabilidade e a consistência das soluções em relação aos dados fornecidos, não constituindo uma prova de otimalidade.
+
+### Controle de versão
+
+**Branch:** feat/validacao-solucoes
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultado
+
+[Registrar após as verificações manuais.]
