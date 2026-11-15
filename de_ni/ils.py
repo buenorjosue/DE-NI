@@ -1,8 +1,9 @@
 import random
 from decimal import Decimal
 from pathlib import Path
+from collections.abc import Sequence
 
-from de_ni.dados import Ponto, carregar_pontos
+from de_ni.dados import NoMCLP, carregar_pontos
 from de_ni.cobertura import construir_matriz_cobertura
 from de_ni.construcao import construir_solucao
 from de_ni.avaliacao import avaliar_solucao
@@ -15,7 +16,7 @@ from de_ni.busca_local import (
 
 def perturbar_solucao(
     solucao_atual: set[int],
-    candidatos: list[Ponto],
+    candidatos: Sequence[NoMCLP],
     q: int,
     gerador: random.Random
 ) -> set[int]:
@@ -53,8 +54,8 @@ def perturbar_solucao(
 
 
 def executar_ils(
-    demandas: list[Ponto],
-    candidatos: list[Ponto],
+    demandas: Sequence[NoMCLP],
+    candidatos: Sequence[NoMCLP],
     matriz: list[list[int]],
     p: int,
     alpha: float,
@@ -222,7 +223,7 @@ if __name__ == "__main__":
         p=10,
         alpha=0.5,
         q=2,
-        max_iteracoes=100,
+        max_iteracoes=10,
         tipo_busca="best",
         semente=42,
         mostrar_passos=True

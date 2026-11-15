@@ -604,3 +604,57 @@ A preparação experimental compreenderá a integração das instâncias externa
 Serão avaliados a qualidade das soluções, o tempo computacional, a cobertura ponderada e, quando aplicável, o custo de implantação.
 
 Os resultados heurísticos serão apresentados como melhores soluções encontradas nas respectivas execuções. A afirmação de otimalidade global dependerá de uma referência exata comprovada para a mesma instância.
+
+## Etapa 3.2: Integração das Instâncias de Benchmark
+
+### Objetivo
+
+Ampliar a capacidade do software DE-NI para resolver instâncias do Problema de Máxima Cobertura provenientes da literatura, preservando as metaheurísticas anteriormente implementadas.
+
+### Desenvolvimento
+
+A representação dos pesos de demanda foi generalizada, permitindo que os algoritmos utilizem diferentes fontes de dados sem modificar a função objetivo do MCLP.
+
+Para a instância de Nova Iguaçu, foi preservada a definição do peso como o produto entre impacto e criticidade.
+
+Foram desenvolvidos os módulos `benchmarks.py` e `redes.py`, responsáveis pela leitura das instâncias externas e pelo processamento das distâncias em redes.
+
+O algoritmo de Floyd-Warshall foi implementado para calcular os menores caminhos entre todos os pares de vértices.
+
+A matriz binária de cobertura é construída considerando que uma demanda está coberta quando a menor distância até uma instalação não ultrapassa o raio estabelecido.
+
+### Adaptação da OR-Library
+
+Foram selecionadas as instâncias pmed1, pmed2 e pmed6.
+
+Como os arquivos originais foram desenvolvidos para o problema da p-mediana e não fornecem pesos de demanda explícitos, foram adotados pesos unitários para a adaptação ao MCLP.
+
+A rede foi considerada não direcionada. Para registros repetidos de uma mesma aresta, foi mantido o último comprimento informado, conforme a documentação da OR-Library.
+
+### Instâncias de Galvão e ReVelle
+
+Foram selecionadas as instâncias GR100 e GR150, disponibilizadas no repositório associado ao trabalho de Wang e Zhou.
+
+Foi implementado um leitor provisório para o formato dos arquivos, considerando os comprimentos das arestas e os valores de demanda presentes nos registros.
+
+A associação sequencial dos pesos aos identificadores dos vértices e o tratamento das arestas repetidas deverão ser confirmados antes da utilização definitiva dos resultados experimentais.
+
+### Preservação dos algoritmos
+
+A generalização dos dados não modificou os procedimentos de construção, busca local, perturbação ou aceitação das metaheurísticas GRASP e ILS.
+
+### Limitações
+
+Os parâmetros utilizados nas primeiras execuções possuem caráter demonstrativo.
+
+As instâncias externas não possuem custos financeiros de implantação diretamente comparáveis aos custos dos bueiros inteligentes.
+
+As verificações de otimalidade, a validação definitiva das instâncias e a comparação experimental serão realizadas posteriormente.
+
+### Controle de versão
+
+**Branch:** feat/integracao-benchmarks
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]

@@ -24,6 +24,18 @@ class Ponto:
     latitude: float
     longitude: float
 
+    @property ## Permite acessar o resultado de uma função como se fosse um atributo do objeto.
+    def peso(self) -> Decimal:
+        return self.impacto * self.criticidade
+
+
+@dataclass(frozen=True)
+class NoBenchmark:
+    id: int
+    peso: Decimal
+
+NoMCLP = Ponto | NoBenchmark
+
 ## Função para converter de 5.704,10 para 5704.10.
 
 def converter_numero(valor: str) -> Decimal:

@@ -1,8 +1,9 @@
 import random
 from decimal import Decimal
 from pathlib import Path
+from collections.abc import Sequence
 
-from de_ni.dados import Ponto, carregar_pontos
+from de_ni.dados import NoMCLP, carregar_pontos
 from de_ni.cobertura import construir_matriz_cobertura
 from de_ni.construcao import construir_solucao
 from de_ni.avaliacao import avaliar_solucao
@@ -14,8 +15,8 @@ from de_ni.busca_local import (
 
 
 def executar_grasp(
-    demandas: list[Ponto],
-    candidatos: list[Ponto],
+    demandas: Sequence[NoMCLP],
+    candidatos: Sequence[NoMCLP],
     matriz: list[list[int]],
     p: int,
     alpha: float,
@@ -51,8 +52,6 @@ def executar_grasp(
             alpha,
             gerador
         )
-
-        print(solucao_inicial)
         
 
         if tipo_busca == "first":
@@ -90,8 +89,6 @@ def executar_grasp(
                 f"melhor beneficio encontrado ate agora = {melhor_beneficio}"
             )
 
-        print(beneficio_inicial)
-
     return melhor_solucao, melhor_beneficio
 
 
@@ -104,7 +101,7 @@ if __name__ == "__main__":
 
     pontos = carregar_pontos(caminho)
 
-    raio_exemplo = 600.0
+    raio_exemplo = 500.0
 
     matriz = construir_matriz_cobertura(
         pontos, pontos, raio_exemplo
@@ -116,7 +113,7 @@ if __name__ == "__main__":
         matriz=matriz,
         p=10,
         alpha=0.5,
-        max_iteracoes=100,
+        max_iteracoes=10,
         tipo_busca="best",
         semente=1911,
         mostrar_passos=True
