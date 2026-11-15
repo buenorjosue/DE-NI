@@ -577,3 +577,30 @@ A matriz de cobertura representa proximidade espacial, não uma simulação hidr
 ### Resultado da atividade
 
 [Registrar após execução, revisão e integração do código.]
+
+
+## Etapa 3.1: Seleção das Instâncias de Benchmark
+
+### Objetivo
+
+Ampliar a avaliação computacional do software DE-NI mediante a utilização de instâncias de referência disponíveis na literatura de Pesquisa Operacional.
+
+### Justificativa
+
+Considerando que a instância de Nova Iguaçu foi elaborada especificamente para este trabalho e apresenta dimensão reduzida, propõe-se a utilização de benchmarks externos para avaliar o comportamento das metaheurísticas GRASP e ILS em diferentes configurações do Problema de Máxima Cobertura.
+
+### Fontes selecionadas
+
+- OR-Library, de J. E. Beasley.
+- Instâncias de Galvão e ReVelle.
+- Repositório associado ao artigo Cross-Entropy Method for the Maximal Covering Location Problem, de Wang e Zhou.
+
+As instâncias originalmente destinadas a outros problemas de localização serão adaptadas para o MCLP, com registro explícito das transformações realizadas e dos parâmetros adotados.
+
+### Metodologia prevista
+
+A preparação experimental compreenderá a integração das instâncias externas, a validação dos algoritmos, a calibração dos parâmetros e a execução de experimentos computacionais com múltiplas sementes pseudoaleatórias.
+
+Serão avaliados a qualidade das soluções, o tempo computacional, a cobertura ponderada e, quando aplicável, o custo de implantação.
+
+Os resultados heurísticos serão apresentados como melhores soluções encontradas nas respectivas execuções. A afirmação de otimalidade global dependerá de uma referência exata comprovada para a mesma instância.
