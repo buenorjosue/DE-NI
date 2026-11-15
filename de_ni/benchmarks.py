@@ -134,6 +134,7 @@ if __name__ == "__main__":
     )
     from de_ni.grasp import executar_grasp
     from de_ni.ils import executar_ils
+    from de_ni.validacao import validar_solucao
 
     pasta = (
         Path(__file__).resolve().parent.parent
@@ -142,7 +143,11 @@ if __name__ == "__main__":
     )
 
     configuracoes = [
-        ("or_library", "pmed6.txt", 5, 50)
+        ("or_library", "pmed1.txt", 5, 50),
+        ("or_library", "pmed2.txt", 10, 50),
+        ("or_library", "pmed6.txt", 5, 30),
+        ("galvao_revelle", "GR100.txt", 8, 65),
+        ("galvao_revelle", "GR150.txt", 8, 80)
     ]
 
     for grupo, arquivo, p, raio in configuracoes:
@@ -203,5 +208,31 @@ if __name__ == "__main__":
             mostrar_passos=True
         )
 
+        
+        cobertas_grasp, _ = validar_solucao(
+            nos,
+            nos,
+            matriz,
+            solucao_grasp,
+            p,
+            beneficio_grasp
+        )
+
+        cobertas_ils, _ = validar_solucao(
+            nos,
+            nos,
+            matriz,
+            solucao_ils,
+            p,
+            beneficio_ils
+        )
+
+        print("\nValidacao GRASP: OK")
+        print(f"Demandas cobertas: {len(cobertas_grasp)}")
+        print(f"Solucao GRASP: {sorted(solucao_grasp)}")
+        print(f"Beneficio GRASP: {beneficio_grasp}")
+
+        print("\nValidacao ILS: OK")
+        print(f"Demandas cobertas: {len(cobertas_ils)}")
         print(f"Solucao ILS: {sorted(solucao_ils)}")
         print(f"Beneficio ILS: {beneficio_ils}")
