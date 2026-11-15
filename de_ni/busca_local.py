@@ -1,16 +1,17 @@
 import random
 from pathlib import Path
 from itertools import combinations
+from collections.abc import Sequence
 
-from de_ni.dados import Ponto, carregar_pontos
+from de_ni.dados import NoMCLP, carregar_pontos
 from de_ni.cobertura import construir_matriz_cobertura
 from de_ni.avaliacao import avaliar_solucao
 from de_ni.construcao import construir_solucao
 
 
 def first_improvement(
-    demandas: list[Ponto],
-    candidatos: list[Ponto],
+    demandas: Sequence[NoMCLP],
+    candidatos: Sequence[NoMCLP],
     matriz: list[list[int]],
     solucao_inicial: set[int],
     mostrar_passos: bool = False
@@ -84,8 +85,8 @@ def first_improvement(
     return solucao
 
 def best_improvement(
-    demandas: list[Ponto],
-    candidatos: list[Ponto],
+    demandas: Sequence[NoMCLP],
+    candidatos: Sequence[NoMCLP],
     matriz: list[list[int]],
     solucao_inicial: set[int],
     mostrar_passos: bool = False
@@ -166,8 +167,8 @@ def best_improvement(
     return solucao
 
 def dois_swap(
-    demandas: list[Ponto],
-    candidatos: list[Ponto],
+    demandas: Sequence[NoMCLP],
+    candidatos: Sequence[NoMCLP],
     matriz: list[list[int]],
     solucao_inicial: set[int],
     mostrar_passos: bool = False

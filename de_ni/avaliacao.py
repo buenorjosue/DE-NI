@@ -1,13 +1,14 @@
 from decimal import Decimal
 from pathlib import Path
+from collections.abc import Sequence
 
-from de_ni.dados import Ponto, carregar_pontos
+from de_ni.dados import NoMCLP, carregar_pontos
 from de_ni.cobertura import construir_matriz_cobertura
 
 
 def avaliar_solucao(
-    demandas: list[Ponto],
-    candidatos: list[Ponto],
+    demandas: Sequence[NoMCLP],
+    candidatos: Sequence[NoMCLP],
     matriz: list[list[int]],
     selecionados: set[int]
 ) -> Decimal:
@@ -40,7 +41,7 @@ def avaliar_solucao(
                 break
 
         if coberto:
-            peso = demanda.impacto * demanda.criticidade
+            peso = demanda.peso
             beneficio_total += peso
 
     return beneficio_total

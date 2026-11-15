@@ -1,15 +1,16 @@
 import random ## A biblioteca random será responsável pelo sorteio dos candidatos da LRC.
 from decimal import Decimal
 from pathlib import Path
+from collections.abc import Sequence ## Sequence indica que as funções podem receber uma sequência de elementos, como uma lista, sem exigir que essa sequência seja modificada.
 
-from de_ni.dados import Ponto, carregar_pontos
+from de_ni.dados import NoMCLP, carregar_pontos
 from de_ni.cobertura import construir_matriz_cobertura
 from de_ni.avaliacao import avaliar_solucao
 
 
 def construir_solucao(
-    demandas: list[Ponto],
-    candidatos: list[Ponto],
+    demandas: Sequence[NoMCLP],
+    candidatos: Sequence[NoMCLP],
     matriz: list[list[int]],
     p: int,
     alpha: float,
@@ -28,7 +29,7 @@ def construir_solucao(
     alpha_decimal = Decimal(str(alpha))
 
     pesos = [
-        demanda.impacto * demanda.criticidade
+        demanda.peso
         for demanda in demandas
     ]
 
