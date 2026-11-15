@@ -87,7 +87,7 @@ def executar_grasp(
                 f"Iteracao {iteracao}: "
                 f"construcao = {beneficio_inicial}, "
                 f"apos busca = {beneficio}, "
-                f"melhor global = {melhor_beneficio}"
+                f"melhor beneficio encontrado ate agora = {melhor_beneficio}"
             )
 
         print(beneficio_inicial)
@@ -104,7 +104,7 @@ if __name__ == "__main__":
 
     pontos = carregar_pontos(caminho)
 
-    raio_exemplo = 500.0
+    raio_exemplo = 600.0
 
     matriz = construir_matriz_cobertura(
         pontos, pontos, raio_exemplo
@@ -117,13 +117,16 @@ if __name__ == "__main__":
         p=10,
         alpha=0.5,
         max_iteracoes=100,
-        tipo_busca="first",
-        semente=11,
+        tipo_busca="best",
+        semente=1911,
         mostrar_passos=True
     )
 
     print("\n--- RESULTADO DO GRASP ---")
-    print(f"Busca local utilizada: First Improvement")
-    print(f"Melhor solucao: {sorted(melhor_solucao)}")
-    print(f"Melhor beneficio: {melhor_beneficio}")
+    print(f"Busca local utilizada: Best Improvement")
+    print(
+        f"Melhor solucao encontrada nesta execucao: "
+        f"{sorted(melhor_solucao)}"
+    )
+    print(f"Beneficio dessa solucao: {melhor_beneficio}")
     print(f"Instalacoes selecionadas: {len(melhor_solucao)}")

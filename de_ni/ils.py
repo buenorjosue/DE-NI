@@ -196,7 +196,7 @@ def executar_ils(
             )
             print(
                 f"Aceita = {resposta}, "
-                f"melhor global = {melhor_beneficio}"
+                f"melhor beneficio encontrado ate agora = {melhor_beneficio}"
             )
 
     return melhor_solucao, melhor_beneficio
@@ -222,13 +222,16 @@ if __name__ == "__main__":
         p=10,
         alpha=0.5,
         q=2,
-        max_iteracoes=5,
-        tipo_busca="first",
+        max_iteracoes=100,
+        tipo_busca="best",
         semente=42,
         mostrar_passos=True
     )
 
     print("\n--- RESULTADO DO ILS ---")
-    print(f"Melhor solucao: {sorted(melhor_solucao)}")
-    print(f"Melhor beneficio: {melhor_beneficio}")
+    print(
+        f"Melhor solucao encontrada nesta execucao: "
+        f"{sorted(melhor_solucao)}"
+    )
+    print(f"Beneficio dessa solucao: {melhor_beneficio}")
     print(f"Instalacoes selecionadas: {len(melhor_solucao)}")
