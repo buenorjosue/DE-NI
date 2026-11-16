@@ -778,4 +778,68 @@ Os procedimentos de mensuração não modificam a lógica das metaheurísticas i
 
 [Registrar após a execução e conferência dos indicadores.]
 
-a
+## Etapa 3.5: Automatização das Execuções Experimentais
+
+**Data:** [preencher]
+
+**Responsáveis:** [preencher]
+
+### Objetivo
+
+Desenvolver uma infraestrutura para automatizar as execuções computacionais dos algoritmos implementados no DE-NI, permitindo configurar parâmetros, selecionar instâncias, utilizar múltiplas sementes pseudoaleatórias e armazenar os resultados experimentais.
+
+### Desenvolvimento
+
+Foi desenvolvido o módulo `experimentos.py`, utilizando Python 3.12 e os módulos previamente implementados no software.
+
+Foram criadas as classes `Cenario` e `Configuracao`, responsáveis pela representação dos parâmetros das instâncias e dos algoritmos, respectivamente.
+
+O módulo permite executar a heurística construtiva e as seis variantes das metaheurísticas GRASP e ILS, considerando as estratégias de busca local First Improvement, Best Improvement e 2-Swap.
+
+As combinações de parâmetros são geradas automaticamente, considerando somente os parâmetros aplicáveis a cada método.
+
+As instâncias são preparadas antes das execuções, evitando a repetição desnecessária do cálculo das matrizes de cobertura.
+
+### Armazenamento dos resultados
+
+Os indicadores produzidos pelo módulo de métricas são exportados para arquivos CSV.
+
+Cada registro contém a identificação da instância, o algoritmo utilizado, os parâmetros de execução, a semente pseudoaleatória, o benefício, os indicadores de cobertura, o custo de implantação quando aplicável, o tempo computacional e os identificadores das instalações e demandas cobertas.
+
+Os resultados são gravados individualmente após a conclusão e validação de cada execução.
+
+### Reprodutibilidade
+
+Cada execução utiliza uma semente pseudoaleatória explicitamente definida.
+
+As configurações são armazenadas juntamente com os indicadores de desempenho, permitindo identificar as condições nas quais cada resultado foi obtido.
+
+### Execuções demonstrativas
+
+Foi planejado um lote inicial de 30 execuções utilizando as instâncias de Nova Iguaçu e pmed6, três sementes e cinco métodos.
+
+Foi prevista uma execução complementar reduzida para verificar a integração das sete estratégias, incluindo as variantes com busca local 2-Swap.
+
+**Quantidade de registros obtidos:** [preencher]
+
+### Limitações
+
+As configurações utilizadas nesta atividade possuem caráter demonstrativo e não representam parâmetros calibrados.
+
+A implementação não modifica a lógica das metaheurísticas existentes e não inclui um método exato de resolução do MCLP.
+
+A análise estatística, a calibração dos parâmetros e os experimentos definitivos serão realizados nas etapas posteriores.
+
+A versão atual não contempla a retomada automática de lotes interrompidos.
+
+### Controle de versão
+
+**Branch:** feat/automatizacao-experimentos
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultado da atividade
+
+[Registrar após a execução e conferência dos arquivos CSV.]
