@@ -700,3 +700,80 @@ O procedimento verifica a viabilidade e a consistência das soluções em relaç
 ### Resultado
 
 [Registrar após as verificações manuais.]
+
+## Etapa 3.4: Implementação das Métricas de Desempenho
+
+**Data:** [preencher]
+
+**Responsáveis:** [preencher]
+
+### Objetivo
+
+Implementar os indicadores de desempenho necessários à calibração dos parâmetros e à avaliação experimental das metaheurísticas GRASP e ILS aplicadas ao Problema de Máxima Cobertura.
+
+### Desenvolvimento
+
+Foi desenvolvido o módulo `metricas.py`, responsável pela mensuração do tempo computacional e pelo cálculo dos indicadores associados às soluções produzidas pelos algoritmos.
+
+Foi criada a classe `ResultadoExecucao`, destinada ao armazenamento estruturado das informações de cada execução.
+
+Os indicadores implementados compreendem:
+
+- Benefício ponderado de cobertura.
+- Quantidade de demandas cobertas.
+- Percentual de cobertura simples.
+- Percentual de cobertura ponderada.
+- Custo financeiro de implantação, quando disponível.
+- Tempo computacional.
+
+### Medição do tempo computacional
+
+A mensuração do tempo foi implementada utilizando a função `perf_counter()` da biblioteca padrão do Python.
+
+O intervalo medido compreende a execução do algoritmo de resolução, desconsiderando a leitura dos arquivos, a preparação das matrizes de cobertura, a validação posterior e a apresentação dos resultados.
+
+As mensagens de acompanhamento dos algoritmos são desativadas durante as medições.
+
+### Indicadores de cobertura
+
+A cobertura simples corresponde à proporção de demandas atendidas em relação à quantidade total de demandas da instância.
+
+A cobertura ponderada corresponde à proporção do benefício obtido em relação à soma dos pesos de todas as demandas.
+
+Ambos os indicadores são calculados com base nas informações verificadas pelo módulo de validação.
+
+### Custo de implantação
+
+O custo de implantação é calculado pela soma dos custos financeiros dos candidatos selecionados.
+
+Nas instâncias externas que não possuem informações financeiras de instalação, o indicador é considerado não aplicável.
+
+O custo constitui um indicador complementar de análise, não modificando a função objetivo do MCLP adotada no trabalho.
+
+### Execução demonstrativa
+
+Foi desenvolvido o módulo `demonstrar_metricas.py` para permitir a conferência manual dos indicadores.
+
+Foram selecionadas a instância de Nova Iguaçu e a instância pmed6 da OR-Library para as execuções demonstrativas.
+
+São utilizados os métodos de construção gulosa randomizada e adaptativa, GRASP First Improvement e ILS First Improvement.
+
+### Limitações
+
+As execuções desta atividade possuem caráter demonstrativo.
+
+A calibração dos parâmetros, a repetição das execuções com diferentes sementes e a análise estatística dos resultados serão realizadas nas etapas posteriores.
+
+Os procedimentos de mensuração não modificam a lógica das metaheurísticas implementadas anteriormente.
+
+### Controle de versão
+
+**Branch:** feat/metricas-desempenho
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultado da atividade
+
+[Registrar após a execução e conferência dos indicadores.]
