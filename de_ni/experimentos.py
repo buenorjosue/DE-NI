@@ -101,8 +101,7 @@ def gerar_configuracoes( ## Ela recebe as listas de métodos, sementes e parâme
 
 def preparar_cenario( ## Essa função é responsável por carregar os dados e construir a matriz de cobertura adequada para cada instância.
     cenario: Cenario,
-    pasta_dados: Path,
-    permitir_gr_provisorio: bool = False
+    pasta_dados: Path
 ) -> tuple[Sequence[NoMCLP], list[list[int]]]:
 
     if cenario.grupo == "nova_iguacu":
@@ -118,10 +117,7 @@ def preparar_cenario( ## Essa função é responsável por carregar os dados e c
         instancia = ler_or_library(caminho)
 
     elif cenario.grupo == "galvao_revelle":
-        instancia = ler_galvao_revelle(
-            caminho,
-            aceitar_formato_provisorio=permitir_gr_provisorio
-        )
+        instancia = ler_galvao_revelle(caminho)
 
     else:
         raise ValueError("Grupo de instancia desconhecido.")
@@ -200,7 +196,7 @@ def montar_linha( ## Essa função transforma os objetos Cenario, Configuracao e
         "grupo": cenario.grupo,
         "arquivo": cenario.arquivo,
         "leitura_gr_provisoria": (
-            "sim" if cenario.grupo == "galvao_revelle" else None
+            "nao" if cenario.grupo == "galvao_revelle" else None
         ),
         "total_demandas": resultado.total_demandas,
         "p": cenario.p,
@@ -226,11 +222,10 @@ def montar_linha( ## Essa função transforma os objetos Cenario, Configuracao e
 
 
 def executar_lote( ## Essa função integra todas as outras partes.
-    cenarios: Sequence[Cenario], 
+    cenarios: Sequence[Cenario],
     configuracoes: Sequence[Configuracao],
     pasta_dados: Path,
-    caminho_saida: Path,
-    permitir_gr_provisorio: bool = False
+    caminho_saida: Path
 ) -> None:
 
     if not cenarios or not configuracoes:
@@ -247,7 +242,7 @@ def executar_lote( ## Essa função integra todas as outras partes.
 
         for cenario in cenarios:
             nos, matriz = preparar_cenario(
-                cenario, pasta_dados, permitir_gr_provisorio
+                cenario, pasta_dados
             )
 
             if not 1 <= cenario.p <= len(nos):
@@ -302,16 +297,15 @@ if __name__ == "__main__":
     }
 
     cenarios = [
-        Cenario(
-            "nova_iguacu_p2",
-            "nova_iguacu",
-            "dataset_deni.csv",
-            2,
-            500
-        )
+        disponiveis["GR100"],
+        disponiveis["GR150"]
     ]
 
-    metodos = list(METODOS)
+    metodos = [
+        "construcao",
+        "grasp_first",
+        "ils_first"
+    ]
 
     configuracoes = gerar_configuracoes(
         metodos=metodos,
@@ -320,11 +314,13 @@ if __name__ == "__main__":
         iteracoes=[1],
         valores_q=[2]
     )
-
+    
     identificador = datetime.now().strftime("%Y%m%d_%H%M%S_%f")
     caminho_saida = raiz / "resultados" / f"piloto_{identificador}.csv"
 
     executar_lote(
-        cenarios, configuracoes, raiz / "dados", caminho_saida,
-        permitir_gr_provisorio=False
+        cenarios,
+        configuracoes,
+        raiz / "dados",
+        caminho_saida
     )

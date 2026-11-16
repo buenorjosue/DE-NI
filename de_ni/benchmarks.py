@@ -65,15 +65,8 @@ def ler_or_library(
     )
 
 def ler_galvao_revelle(
-    caminho: str | Path,
-    aceitar_formato_provisorio: bool = False
+    caminho: str | Path
 ) -> InstanciaBenchmark:
-
-    if not aceitar_formato_provisorio:
-        raise ValueError(
-            "A interpretacao dos pesos GR ainda "
-            "precisa ser confirmada."
-        )
 
     linhas = ler_linhas(caminho)
 
@@ -157,10 +150,7 @@ if __name__ == "__main__":
         if grupo == "or_library":
             instancia = ler_or_library(caminho)
         else:
-            instancia = ler_galvao_revelle(
-                caminho,
-                aceitar_formato_provisorio=True
-            )
+            instancia = ler_galvao_revelle(caminho)
 
         distancias = floyd_warshall(
             instancia.distancias_diretas
@@ -173,9 +163,6 @@ if __name__ == "__main__":
         nos = instancia.nos
 
         print(f"\n=== {instancia.nome} ===")
-
-        if grupo == "galvao_revelle":
-            print("Interpretacao provisoria dos pesos GR.")
 
         print(f"Quantidade de nos: {len(nos)}")
         print(f"Instalacoes: {p}")
