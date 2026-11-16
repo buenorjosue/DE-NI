@@ -777,3 +777,5 @@ Os procedimentos de mensuração não modificam a lógica das metaheurísticas i
 ### Resultado da atividade
 
 [Registrar após a execução e conferência dos indicadores.]
+
+a
