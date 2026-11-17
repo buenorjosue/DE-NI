@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="510" viewBox="0 0 840 510">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#202631">
+<text x="420.0" y="32" text-anchor="middle" font-size="20" font-weight="bold">Cobertura ponderada média por alpha</text>
+<text transform="translate(20 240.0) rotate(-90)" text-anchor="middle" font-size="13">Cobertura (%)</text>
+<line x1="86" y1="415.0" x2="806" y2="415.0" stroke="#dce1e8"/>
+<text x="76" y="419.0" text-anchor="end" font-size="12">0</text>
+<line x1="86" y1="345.0" x2="806" y2="345.0" stroke="#dce1e8"/>
+<text x="76" y="349.0" text-anchor="end" font-size="12">20</text>
+<line x1="86" y1="275.0" x2="806" y2="275.0" stroke="#dce1e8"/>
+<text x="76" y="279.0" text-anchor="end" font-size="12">40</text>
+<line x1="86" y1="205.0" x2="806" y2="205.0" stroke="#dce1e8"/>
+<text x="76" y="209.0" text-anchor="end" font-size="12">60</text>
+<line x1="86" y1="135.0" x2="806" y2="135.0" stroke="#dce1e8"/>
+<text x="76" y="139.0" text-anchor="end" font-size="12">80</text>
+<line x1="86" y1="65.0" x2="806" y2="65.0" stroke="#dce1e8"/>
+<text x="76" y="69.0" text-anchor="end" font-size="12">100</text>
+<path d="M86 65 V415 H806" fill="none" stroke="#5e6775"/>
+<text x="86.0" y="435" text-anchor="middle" font-size="12">0,0</text>
+<text x="158.0" y="435" text-anchor="middle" font-size="12">0,1</text>
+<text x="230.0" y="435" text-anchor="middle" font-size="12">0,2</text>
+<text x="302.0" y="435" text-anchor="middle" font-size="12">0,3</text>
+<text x="374.0" y="435" text-anchor="middle" font-size="12">0,4</text>
+<text x="446.0" y="435" text-anchor="middle" font-size="12">0,5</text>
+<text x="518.0" y="435" text-anchor="middle" font-size="12">0,6</text>
+<text x="590.0" y="435" text-anchor="middle" font-size="12">0,7</text>
+<text x="662.0" y="435" text-anchor="middle" font-size="12">0,8</text>
+<text x="734.0" y="435" text-anchor="middle" font-size="12">0,9</text>
+<text x="806.0" y="435" text-anchor="middle" font-size="12">1,0</text>
+<text x="446.0" y="455" text-anchor="middle" font-size="13">Alpha</text>
+<polyline points="86.000,266.017 158.000,253.300 230.000,235.450 302.000,220.633 374.000,217.833 446.000,206.983 518.000,199.633 590.000,192.167 662.000,185.983 734.000,181.083 806.000,181.317" fill="none" stroke="#1769aa" stroke-width="2.5"/>
+<circle cx="86.000" cy="266.017" r="3.5" fill="#1769aa"/>
+<circle cx="158.000" cy="253.300" r="3.5" fill="#1769aa"/>
+<circle cx="230.000" cy="235.450" r="3.5" fill="#1769aa"/>
+<circle cx="302.000" cy="220.633" r="3.5" fill="#1769aa"/>
+<circle cx="374.000" cy="217.833" r="3.5" fill="#1769aa"/>
+<circle cx="446.000" cy="206.983" r="3.5" fill="#1769aa"/>
+<circle cx="518.000" cy="199.633" r="3.5" fill="#1769aa"/>
+<circle cx="590.000" cy="192.167" r="3.5" fill="#1769aa"/>
+<circle cx="662.000" cy="185.983" r="3.5" fill="#1769aa"/>
+<circle cx="734.000" cy="181.083" r="3.5" fill="#1769aa"/>
+<circle cx="806.000" cy="181.317" r="3.5" fill="#1769aa"/>
+<line x1="115" y1="480" x2="137" y2="480" stroke="#1769aa" stroke-width="3"/>
+<text x="143" y="484" font-size="12">pmed2</text>
+<polyline points="86.000,254.992 158.000,250.967 230.000,229.092 302.000,214.450 374.000,204.883 446.000,193.450 518.000,183.008 590.000,175.367 662.000,167.608 734.000,163.058 806.000,157.750" fill="none" stroke="#c44e22" stroke-width="2.5"/>
+<circle cx="86.000" cy="254.992" r="3.5" fill="#c44e22"/>
+<circle cx="158.000" cy="250.967" r="3.5" fill="#c44e22"/>
+<circle cx="230.000" cy="229.092" r="3.5" fill="#c44e22"/>
+<circle cx="302.000" cy="214.450" r="3.5" fill="#c44e22"/>
+<circle cx="374.000" cy="204.883" r="3.5" fill="#c44e22"/>
+<circle cx="446.000" cy="193.450" r="3.5" fill="#c44e22"/>
+<circle cx="518.000" cy="183.008" r="3.5" fill="#c44e22"/>
+<circle cx="590.000" cy="175.367" r="3.5" fill="#c44e22"/>
+<circle cx="662.000" cy="167.608" r="3.5" fill="#c44e22"/>
+<circle cx="734.000" cy="163.058" r="3.5" fill="#c44e22"/>
+<circle cx="806.000" cy="157.750" r="3.5" fill="#c44e22"/>
+<line x1="290" y1="480" x2="312" y2="480" stroke="#c44e22" stroke-width="3"/>
+<text x="318" y="484" font-size="12">pmed6</text>
+<polyline points="86.000,200.585 158.000,190.114 230.000,189.806 302.000,179.199 374.000,165.123 446.000,151.479 518.000,135.317 590.000,123.098 662.000,115.900 734.000,111.081 806.000,108.946" fill="none" stroke="#16845d" stroke-width="2.5"/>
+<circle cx="86.000" cy="200.585" r="3.5" fill="#16845d"/>
+<circle cx="158.000" cy="190.114" r="3.5" fill="#16845d"/>
+<circle cx="230.000" cy="189.806" r="3.5" fill="#16845d"/>
+<circle cx="302.000" cy="179.199" r="3.5" fill="#16845d"/>
+<circle cx="374.000" cy="165.123" r="3.5" fill="#16845d"/>
+<circle cx="446.000" cy="151.479" r="3.5" fill="#16845d"/>
+<circle cx="518.000" cy="135.317" r="3.5" fill="#16845d"/>
+<circle cx="590.000" cy="123.098" r="3.5" fill="#16845d"/>
+<circle cx="662.000" cy="115.900" r="3.5" fill="#16845d"/>
+<circle cx="734.000" cy="111.081" r="3.5" fill="#16845d"/>
+<circle cx="806.000" cy="108.946" r="3.5" fill="#16845d"/>
+<line x1="465" y1="480" x2="487" y2="480" stroke="#16845d" stroke-width="3"/>
+<text x="493" y="484" font-size="12">GR100</text>
+<polyline points="86.000,240.531 158.000,231.460 230.000,218.116 302.000,204.761 374.000,195.947 446.000,183.971 518.000,172.653 590.000,163.544 662.000,156.497 734.000,151.741 806.000,149.338" fill="none" stroke="#3e3e47" stroke-width="2.5"/>
+<circle cx="86.000" cy="240.531" r="3.5" fill="#3e3e47"/>
+<circle cx="158.000" cy="231.460" r="3.5" fill="#3e3e47"/>
+<circle cx="230.000" cy="218.116" r="3.5" fill="#3e3e47"/>
+<circle cx="302.000" cy="204.761" r="3.5" fill="#3e3e47"/>
+<circle cx="374.000" cy="195.947" r="3.5" fill="#3e3e47"/>
+<circle cx="446.000" cy="183.971" r="3.5" fill="#3e3e47"/>
+<circle cx="518.000" cy="172.653" r="3.5" fill="#3e3e47"/>
+<circle cx="590.000" cy="163.544" r="3.5" fill="#3e3e47"/>
+<circle cx="662.000" cy="156.497" r="3.5" fill="#3e3e47"/>
+<circle cx="734.000" cy="151.741" r="3.5" fill="#3e3e47"/>
+<circle cx="806.000" cy="149.338" r="3.5" fill="#3e3e47"/>
+<line x1="640" y1="480" x2="662" y2="480" stroke="#3e3e47" stroke-width="3"/>
+<text x="668" y="484" font-size="12">Media geral</text>
+</g></svg>

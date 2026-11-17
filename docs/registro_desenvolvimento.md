@@ -843,3 +843,98 @@ A versão atual não contempla a retomada automática de lotes interrompidos.
 ### Resultado da atividade
 
 [Registrar após a execução e conferência dos arquivos CSV.]
+
+## Etapa 4.1: Calibração de Alpha
+
+**Data de início:** 16/11/2026
+
+**Objetivo:** Investigar experimentalmente a influência do parâmetro alpha sobre a qualidade e a diversidade das soluções produzidas pela heurística construtiva.
+
+### Configuração experimental
+
+- Instâncias: pmed2, pmed6 e GR100.
+- Método: heurística construtiva isolada.
+- Valores de alpha: 0,0 a 1,0, com incremento de 0,1.
+- Sementes: 1001 a 1030.
+- Total de execuções planejadas: 990.
+- Linguagem: Python 3.12.
+
+### Desenvolvimento
+
+Foram desenvolvidos os módulos `calibrar_alpha.py` e `analisar_alpha.py`, destinados à automatização das execuções e à análise descritiva dos resultados experimentais.
+
+### Critérios de análise
+
+Serão considerados o benefício médio, o benefício mínimo e máximo observado, o desvio padrão amostral, a cobertura ponderada, o tempo computacional e a diversidade das soluções construídas.
+
+### Resultados
+
+**Execuções concluídas:** [preencher]
+
+**Alpha de maior qualidade:** [preencher]
+
+**Alpha de compromisso:** [preencher]
+
+**Análise dos resultados:** [preencher após conferência]
+
+### Ambiente computacional
+
+**Processador:** [preencher]
+
+**Memória RAM:** [preencher]
+
+**Sistema operacional:** [preencher]
+
+**Versão do Python:** [preencher]
+
+### Controle de versão
+
+**Branch:** feat/calibracao-alpha
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultados da Atividade 4.1
+
+**Execuções planejadas:** 990.
+
+**Execuções concluídas:** 990.
+
+**Alpha de maior qualidade inicial:** 1,0.
+
+**Alpha de compromisso:** 0,9.
+
+**Valores candidatos à calibração das metaheurísticas:** 0,5, 0,8 e 0,9.
+
+A análise dos resultados identificou uma redução expressiva da diversidade das soluções quando foi utilizada uma construção puramente gulosa.
+
+Dessa forma, foi estabelecido que alpha igual a 1,0 será utilizado como referência de construção gulosa, preservando-se o caráter randomizado e adaptativo da fase construtiva nas metaheurísticas.
+
+Os arquivos originais dos experimentos e os resumos estatísticos foram preservados para utilização na monografia.
+
+Não foram necessárias alterações na lógica dos algoritmos implementados anteriormente.
+
+### Encerramento da Atividade 4.1
+
+**Data:** 16/11/2026
+
+**Situação:** Concluída.
+
+Foi concluída a calibração experimental do parâmetro alpha da heurística construtiva implementada no software DE-NI.
+
+Foram realizadas 990 execuções computacionais, contemplando três instâncias de benchmark, onze valores de alpha e 30 sementes pseudoaleatórias por configuração.
+
+Os resultados foram analisados considerando a qualidade das soluções, a estabilidade dos benefícios, a diversidade das construções e o tempo computacional.
+
+Identificou-se que o aumento da intensidade gulosa proporciona uma tendência de melhoria da qualidade inicial das soluções, acompanhada de uma redução da diversidade para valores elevados de alpha.
+
+Com o objetivo de preservar o caráter guloso, randomizado e adaptativo da fase construtiva, foram selecionados os valores 0,5, 0,8 e 0,9 para investigação complementar nas metaheurísticas GRASP e ILS.
+
+Os valores extremos de alpha foram mantidos como referências experimentais, não constituindo configurações definitivas das metaheurísticas.
+
+Os resultados individuais, os resumos estatísticos e os gráficos foram preservados para utilização na monografia.
+
+A atividade foi documentada e versionada no GitHub por meio de commit e Pull Request.
+
+Não foram realizadas alterações na lógica dos algoritmos de otimização.

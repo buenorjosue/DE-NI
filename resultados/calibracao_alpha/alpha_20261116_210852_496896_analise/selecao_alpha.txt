@@ -1,0 +1,4 @@
+Alpha de maior qualidade: 1.0 | Cobertura media: 75.903518%
+Alpha de compromisso: 0.9 | Cobertura media: 75.216856%
+Tolerancia: 1 ponto percentual.
+Candidatos para as proximas atividades; nao sao parametros definitivos.
