@@ -1,0 +1,33 @@
+Data local: 2026-11-16T23:53:33.104329
+Python: 3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]
+Sistema: Windows-11-10.0.26300-SP0
+Processador informado: Intel64 Family 6 Model 165 Stepping 5, GenuineIntel
+Lote: 2swap
+Execucoes planejadas: 18
+Alphas: [0.5, 0.8, 0.9]
+Sementes: [901, 902]
+Iteracoes por execucao: 1
+Completar manualmente: CPU, RAM, commit Git e condicoes de execucao.
+SHA-256 dos arquivos usados:
+de5a3dae548a11b8f080b086c28fa2a27c92de4e50cf73d7d2144b275038bdf3  de_ni\analisar_alpha.py
+e950f5b5e1171943f3ffe02b9988f2d61863a816b4a5529a1db5695844de4c57  de_ni\analisar_piloto_grasp.py
+5fb10b6af442a23c52eb9a6ce77288bf141f61f3d624bd031cceb61c38c4f550  de_ni\avaliacao.py
+c7578c5e7fef841bc77d2c7e4c259b316de277dbc25665cf267fe14bb94b7dcd  de_ni\benchmarks.py
+be9125438fe7092d7bccbdf49acd6223de3b45a9ea12b27ead59d0dd4060bb21  de_ni\busca_local.py
+7a06886be52e3995ad194c5f075c59eeeb0876f41c2e0992c86e6677178c993e  de_ni\calibrar_alpha.py
+4676184a0d39be749ce307aeca9edf18c0db1eb25b331e4e9c21fb8eca158fb8  de_ni\cobertura.py
+08a7d6e4cdab4bc1aebc73cfb92a517507b158c75136ea8ffdc5edc3d7c33f6b  de_ni\construcao.py
+8a7ef6947f68541059e3bdd144af5783ca9a5b7015e0a0e36b2981419dd7286a  de_ni\dados.py
+fffbf607e14b8b68640184f250f2c43a1de441f3d0e1dba44fa34ad686a39fed  de_ni\demonstrar_metricas.py
+90375c55dd1a77f1c9f22d3a7bc354b16874013751734ddaed31a4f8581cfda1  de_ni\experimentos.py
+a68bd6ea6ed3695f83fd91612ab833256afbefc3b4365e7ef89b04648908dbc5  de_ni\grasp.py
+8fa37403a053e6a1e35530b341d360bd63382b68299e26c491e9ec57fa74eb9d  de_ni\ils.py
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  de_ni\init.py
+9f89022742064065a2498df50a174b64f0ec3e00247dce1d67e632358a97a4ea  de_ni\metricas.py
+cf47fc1481d74dd811b61bc8717255f2e29127f101e02e69a11845e8a7832ae9  de_ni\piloto_grasp.py
+f577ac75cc8be7c8f2da78ce31c4a00344cb4064575b7e184a1b7549b26d1f45  de_ni\principal.py
+4d269cd9fd5de90d115735dbf301e19222279472e4a19d0b92b693fc1f6b5035  de_ni\redes.py
+6f24d3a1db65bfeddf859f4f2900cccaa5dc28bf2ce1728b46495b5a041f7196  de_ni\validacao.py
+cf3327037f8f60d2207275a20c094d3ccd0d0bda92b918494e205f3857e55c26  dados\benchmarks\or_library\pmed2.txt
+f0a2e1b40b21f43bf34eaf7b400c6d6f89be50214d9c51d30720e92fc14ea308  dados\benchmarks\or_library\pmed6.txt
+12b5f95891f1a45110f2c55b321ac5f27ef9a2432ef9a480dc37913a6ff86e8b  dados\benchmarks\galvao_revelle\GR100.txt

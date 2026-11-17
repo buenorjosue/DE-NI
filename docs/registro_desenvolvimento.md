@@ -938,3 +938,74 @@ Os resultados individuais, os resumos estatísticos e os gráficos foram preserv
 A atividade foi documentada e versionada no GitHub por meio de commit e Pull Request.
 
 Não foram realizadas alterações na lógica dos algoritmos de otimização.
+
+## Etapa 4.2: Calibração dos Parâmetros do GRASP
+
+### Atividade 4.2.1: Estudo Piloto
+
+**Situação:** Em andamento.
+
+**Objetivo:** Dimensionar o esforço computacional necessário à calibração dos parâmetros do GRASP.
+
+### Configuração experimental
+
+- Instâncias: pmed2, pmed6 e GR100.
+- Alpha: 0,5; 0,8 e 0,9.
+- Sementes: 901 e 902.
+- Iterações por execução: 1.
+- Buscas locais: First Improvement, Best Improvement e 2-Swap.
+- Total de execuções planejadas: 54.
+
+### Desenvolvimento
+
+Foram desenvolvidos os módulos `piloto_grasp.py` e `analisar_piloto_grasp.py`, responsáveis pela execução dos experimentos piloto, análise descritiva dos resultados e projeção dos tempos computacionais.
+
+Os procedimentos preservam integralmente a lógica dos algoritmos de otimização implementados anteriormente.
+
+### Resultados do piloto
+
+**Execuções concluídas:** [preencher]
+
+**Tempo médio GRASP First:** [preencher]
+
+**Tempo médio GRASP Best:** [preencher]
+
+**Tempo médio GRASP 2-Swap:** [preencher]
+
+**Projeção computacional:** [preencher]
+
+**Grade definitiva de iterações:** [definir após análise]
+
+### Controle de versão
+
+**Branch:** feat/calibracao-grasp
+
+### Atividade 4.2.2: Primeiro lote da calibração do GRASP
+
+**Situação:** Primeiro lote concluído. Calibração em andamento.
+
+Foi concluída a primeira parte da calibração experimental das estratégias GRASP First Improvement e GRASP Best Improvement.
+
+Foram realizadas 180 execuções, contemplando as instâncias pmed2, pmed6 e GR100, os valores de alpha iguais a 0,5, 0,8 e 0,9, dez sementes pseudoaleatórias e três iterações por execução.
+
+A conferência dos arquivos experimentais identificou a presença de todas as combinações planejadas, sem registros duplicados.
+
+Os benefícios e os conjuntos de demandas cobertas foram recalculados independentemente a partir dos arquivos das instâncias, apresentando correspondência com os 180 registros.
+
+A cobertura ponderada média geral foi de aproximadamente 76,96% para GRASP First e 76,99% para GRASP Best.
+
+Os tempos computacionais médios observados foram de aproximadamente 0,357 segundo para First Improvement e 0,517 segundo para Best Improvement.
+
+Nas 90 comparações pareadas realizadas, observou-se igualdade de benefício em 70 casos, superioridade do Best Improvement em 12 casos e superioridade do First Improvement em oito casos.
+
+Os resultados são considerados parciais e não foram utilizados para selecionar os parâmetros definitivos.
+
+A próxima execução complementará a amostra com as sementes de 1111 a 1130, totalizando 30 sementes por configuração para o limite de três iterações.
+
+**Arquivo original:** calibracao_1swap_3_parte1_20261117_012114_980670.csv
+
+**Branch:** feat/calibracao-grasp
+
+**Commit:** [preencher após o registro]
+
+**Pull Request:** [preencher após a conclusão da atividade]

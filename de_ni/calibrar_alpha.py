@@ -1,4 +1,3 @@
-"""Atividade 4.1: protocolo de calibração da construção do DE-NI."""
 from datetime import datetime
 from pathlib import Path
 import platform

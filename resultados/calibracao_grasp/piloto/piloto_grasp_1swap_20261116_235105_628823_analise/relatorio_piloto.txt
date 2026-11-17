@@ -1,0 +1,15 @@
+Piloto completo: 54 registros em 27 grupos (2 sementes por grupo).
+Projecoes de custo, nao resultados definitivos nem limites de tempo.
+
+Grade: 10 25 50 100
+grasp_first: 2.154 h (media), 2.950 h (maximo piloto por grupo)
+grasp_best: 3.474 h (media), 4.237 h (maximo piloto por grupo)
+grasp_2swap: 221.694 h (media), 259.038 h (maximo piloto por grupo)
+Total: 227.322 h (estimativa media)
+
+Grade: 5 10 25
+grasp_first: 0.466 h (media), 0.638 h (maximo piloto por grupo)
+grasp_best: 0.751 h (media), 0.916 h (maximo piloto por grupo)
+grasp_2swap: 47.934 h (media), 56.008 h (maximo piloto por grupo)
+Total: 49.151 h (estimativa media)
+Nao usar o piloto para selecionar alpha nem declarar superioridade de um metodo.

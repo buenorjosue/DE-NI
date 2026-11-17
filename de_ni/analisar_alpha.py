@@ -1,4 +1,3 @@
-"""Análise descritiva do lote de calibração de alpha. Biblioteca padrão."""
 import argparse
 import csv
 from collections import defaultdict ## O defaultdict facilita o agrupamento das execuções por instância e alpha.

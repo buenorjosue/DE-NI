@@ -1,0 +1,11 @@
+Data local: 2026-11-17T01:00:48.517218
+Python: 3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]
+Sistema: Windows-11-10.0.26300-SP0
+Processador: Intel64 Family 6 Model 165 Stepping 5, GenuineIntel
+Metodo: grasp_2swap
+Instancias: pmed2, pmed6, GR100
+Alpha: 0.8
+Sementes: 901, 902
+Iteracoes por execucao: 3
+Execucoes planejadas: 6
+Completar manualmente: modelo da CPU, RAM e commit Git.
