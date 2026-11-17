@@ -1009,3 +1009,27 @@ A próxima execução complementará a amostra com as sementes de 1111 a 1130, t
 **Commit:** [preencher após o registro]
 
 **Pull Request:** [preencher após a conclusão da atividade]
+
+### Atividade 4.2.2: Complementação das sementes e avaliação das iterações
+
+**Situação:** Em andamento.
+
+Foi concluída a coleta de 540 execuções do GRASP utilizando três iterações, abrangendo as variantes First Improvement e Best Improvement.
+
+Foram utilizadas três instâncias de calibração, três valores de alpha e 30 sementes pseudoaleatórias por configuração.
+
+A cobertura ponderada média geral registrada foi de 76,9896% para GRASP First e 77,0221% para GRASP Best.
+
+Os tempos médios foram de 0,3571 segundo para First Improvement e 0,5330 segundo para Best Improvement.
+
+Os resultados ainda não foram utilizados para selecionar parâmetros definitivos.
+
+**Próxima execução:** avaliação de cinco iterações com as mesmas instâncias, alphas, buscas locais e sementes.
+
+**Objetivo:** investigar a melhoria marginal do benefício e o aumento do esforço computacional ao ampliar o limite de três para cinco iterações.
+
+**Arquivo da segunda parte:** calibracao_1swap_3_parte2_20261117_013736_939473.csv
+
+**Branch:** feat/calibracao-grasp
+
+**Pull Request final:** pendente até a conclusão da atividade.
