@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="300" viewBox="0 0 850 300">
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Arial, sans-serif" fill="#253142">
+<text x="24" y="32" font-size="20" font-weight="bold">Projeção de tempo da grade candidata (horas)</text>
+<text x="24" y="56" font-size="13">30 sementes, limites 10 / 25 / 50 / 100; extrapolação do piloto.</text>
+<text x="24" y="107" font-size="14">grasp_first</text>
+<rect x="160" y="87" width="5.0034" height="28" rx="2" fill="#27689e"/>
+<text x="175.0034" y="106" font-size="14">2,15 h</text>
+<text x="24" y="168" font-size="14">grasp_best</text>
+<rect x="160" y="148" width="8.0709" height="28" rx="2" fill="#27689e"/>
+<text x="178.0709" y="167" font-size="14">3,47 h</text>
+<text x="24" y="229" font-size="14">grasp_2swap</text>
+<rect x="160" y="209" width="515.0000" height="28" rx="2" fill="#27689e"/>
+<text x="685.0000" y="228" font-size="14">222 h</text>
+<text x="24" y="282" font-size="12">Estimativa linear, não é prazo garantido nem resultado definitivo.</text></g></svg>
