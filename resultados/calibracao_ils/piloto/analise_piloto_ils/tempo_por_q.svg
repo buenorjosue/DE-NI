@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="355" viewBox="0 0 960 355">
+<rect width="100%" height="100%" fill="white"/>
+<text x="20" y="30" font-size="18" fill="#172033" font-family="Arial" font-weight="bold">Tempo medio de execucao por q (s)</text>
+<text x="20" y="49" font-size="12" fill="#334155" font-family="Arial">Piloto: 1-Swap (2 sementes, 3 it.) | 2-Swap (1 semente, 1 it.)</text>
+<text x="177" y="74" text-anchor="middle" font-family="Arial" font-size="14" fill="#172033">ils_first</text>
+<line x1="66" y1="278" x2="315" y2="278" stroke="#64748b"/>
+<line x1="66" y1="90" x2="66" y2="278" stroke="#64748b"/>
+<text x="62" y="90" text-anchor="end" font-family="Arial" font-size="10" fill="#64748b">0.97</text>
+<text x="62" y="278" text-anchor="end" font-family="Arial" font-size="10" fill="#64748b">0.14</text>
+<text x="66.00" y="294" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">1</text>
+<text x="128.25" y="294" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">2</text>
+<text x="190.50" y="294" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">3</text>
+<text x="252.75" y="294" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">4</text>
+<text x="315.00" y="294" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">5</text>
+<polyline points="66.00,245.63 128.25,219.34 190.50,213.35 252.75,206.48 315.00,217.97" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="66.00" cy="245.63" r="3.5" fill="#2563eb"/>
+<circle cx="128.25" cy="219.34" r="3.5" fill="#2563eb"/>
+<circle cx="190.50" cy="213.35" r="3.5" fill="#2563eb"/>
+<circle cx="252.75" cy="206.48" r="3.5" fill="#2563eb"/>
+<circle cx="315.00" cy="217.97" r="3.5" fill="#2563eb"/>
+<polyline points="66.00,204.11 128.25,201.60 190.50,163.85 252.75,111.69 315.00,150.57" fill="none" stroke="#16845d" stroke-width="2"/>
+<circle cx="66.00" cy="204.11" r="3.5" fill="#16845d"/>
+<circle cx="128.25" cy="201.60" r="3.5" fill="#16845d"/>
+<circle cx="190.50" cy="163.85" r="3.5" fill="#16845d"/>
+<circle cx="252.75" cy="111.69" r="3.5" fill="#16845d"/>
+<circle cx="315.00" cy="150.57" r="3.5" fill="#16845d"/>
+<polyline points="66.00,256.31 128.25,241.44 190.50,219.09 252.75,220.03 315.00,196.96" fill="none" stroke="#d97706" stroke-width="2"/>
+<circle cx="66.00" cy="256.31" r="3.5" fill="#d97706"/>
+<circle cx="128.25" cy="241.44" r="3.5" fill="#d97706"/>
+<circle cx="190.50" cy="219.09" r="3.5" fill="#d97706"/>
+<circle cx="252.75" cy="220.03" r="3.5" fill="#d97706"/>
+<circle cx="315.00" cy="196.96" r="3.5" fill="#d97706"/>
+<text x="492" y="74" text-anchor="middle" font-family="Arial" font-size="14" fill="#172033">ils_best</text>
+<line x1="381" y1="278" x2="630" y2="278" stroke="#64748b"/>
+<line x1="381" y1="90" x2="381" y2="278" stroke="#64748b"/>
+<text x="377" y="90" text-anchor="end" font-family="Arial" font-size="10" fill="#64748b">1.71</text>
+<text x="377" y="278" text-anchor="end" font-family="Arial" font-size="10" fill="#64748b">0.10</text>
+<text x="381.00" y="294" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">1</text>
+<text x="443.25" y="294" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">2</text>
+<text x="505.50" y="294" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">3</text>
+<text x="567.75" y="294" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">4</text>
+<text x="630.00" y="294" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">5</text>
+<polyline points="381.00,245.80 443.25,234.66 505.50,212.36 567.75,216.18 630.00,189.52" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="381.00" cy="245.80" r="3.5" fill="#2563eb"/>
+<circle cx="443.25" cy="234.66" r="3.5" fill="#2563eb"/>
+<circle cx="505.50" cy="212.36" r="3.5" fill="#2563eb"/>
+<circle cx="567.75" cy="216.18" r="3.5" fill="#2563eb"/>
+<circle cx="630.00" cy="189.52" r="3.5" fill="#2563eb"/>
+<polyline points="381.00,215.32 443.25,191.39 505.50,168.45 567.75,143.34 630.00,111.69" fill="none" stroke="#16845d" stroke-width="2"/>
+<circle cx="381.00" cy="215.32" r="3.5" fill="#16845d"/>
+<circle cx="443.25" cy="191.39" r="3.5" fill="#16845d"/>
+<circle cx="505.50" cy="168.45" r="3.5" fill="#16845d"/>
+<circle cx="567.75" cy="143.34" r="3.5" fill="#16845d"/>
+<circle cx="630.00" cy="111.69" r="3.5" fill="#16845d"/>
+<polyline points="381.00,256.31 443.25,248.06 505.50,226.84 567.75,216.02 630.00,211.25" fill="none" stroke="#d97706" stroke-width="2"/>
+<circle cx="381.00" cy="256.31" r="3.5" fill="#d97706"/>
+<circle cx="443.25" cy="248.06" r="3.5" fill="#d97706"/>
+<circle cx="505.50" cy="226.84" r="3.5" fill="#d97706"/>
+<circle cx="567.75" cy="216.02" r="3.5" fill="#d97706"/>
+<circle cx="630.00" cy="211.25" r="3.5" fill="#d97706"/>
+<text x="807" y="74" text-anchor="middle" font-family="Arial" font-size="14" fill="#172033">ils_2swap</text>
+<line x1="696" y1="278" x2="945" y2="278" stroke="#64748b"/>
+<line x1="696" y1="90" x2="696" y2="278" stroke="#64748b"/>
+<text x="692" y="90" text-anchor="end" font-family="Arial" font-size="10" fill="#64748b">45.43</text>
+<text x="692" y="278" text-anchor="end" font-family="Arial" font-size="10" fill="#64748b">20.09</text>
+<text x="696.00" y="294" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">1</text>
+<text x="758.25" y="294" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">2</text>
+<text x="820.50" y="294" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">3</text>
+<text x="882.75" y="294" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">4</text>
+<text x="945.00" y="294" text-anchor="middle" font-family="Arial" font-size="11" fill="#334155">5</text>
+<polyline points="696.00,242.59 820.50,250.91 945.00,179.89" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="696.00" cy="242.59" r="3.5" fill="#2563eb"/>
+<circle cx="820.50" cy="250.91" r="3.5" fill="#2563eb"/>
+<circle cx="945.00" cy="179.89" r="3.5" fill="#2563eb"/>
+<polyline points="696.00,142.24 820.50,111.69 945.00,113.22" fill="none" stroke="#16845d" stroke-width="2"/>
+<circle cx="696.00" cy="142.24" r="3.5" fill="#16845d"/>
+<circle cx="820.50" cy="111.69" r="3.5" fill="#16845d"/>
+<circle cx="945.00" cy="113.22" r="3.5" fill="#16845d"/>
+<polyline points="696.00,218.36 820.50,256.31 945.00,240.03" fill="none" stroke="#d97706" stroke-width="2"/>
+<circle cx="696.00" cy="218.36" r="3.5" fill="#d97706"/>
+<circle cx="820.50" cy="256.31" r="3.5" fill="#d97706"/>
+<circle cx="945.00" cy="240.03" r="3.5" fill="#d97706"/>
+<circle cx="260" cy="327" r="5" fill="#2563eb"/>
+<text x="270" y="331" font-family="Arial" font-size="12" fill="#334155">pmed2</text>
+<circle cx="410" cy="327" r="5" fill="#16845d"/>
+<text x="420" y="331" font-family="Arial" font-size="12" fill="#334155">pmed6</text>
+<circle cx="560" cy="327" r="5" fill="#d97706"/>
+<text x="570" y="331" font-family="Arial" font-size="12" fill="#334155">GR100</text>
+</svg>

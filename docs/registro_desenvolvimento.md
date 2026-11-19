@@ -1033,3 +1033,63 @@ Os resultados ainda não foram utilizados para selecionar parâmetros definitivo
 **Branch:** feat/calibracao-grasp
 
 **Pull Request final:** pendente até a conclusão da atividade.
+
+## Atividade 4.3: Calibração da Intensidade de Perturbação do ILS
+
+### Atividade 4.3.1: Estudo Piloto
+
+**Data de início:** 18/11/2026
+
+**Situação:** Em andamento.
+
+### Objetivo
+
+Investigar o efeito da intensidade de perturbação, representada pelo parâmetro q, sobre a qualidade das soluções e o tempo computacional da metaheurística ILS.
+
+### Metodologia
+
+Foram selecionadas as instâncias pmed2, pmed6 e GR100, mantendo o conjunto de calibração utilizado nas atividades anteriores.
+
+O estudo piloto foi organizado em três lotes experimentais:
+
+- ILS First Improvement e Best Improvement, com q de 1 a 5, três iterações e sementes 951 e 952.
+- Execuções de referência para identificar o benefício das soluções iniciais melhoradas.
+- ILS 2-Swap, com q igual a 1, 3 e 5, uma iteração e semente 951.
+
+Foi fixado alpha igual a 0,8 para isolar preliminarmente o efeito do parâmetro q.
+
+O protocolo contempla 69 execuções do ILS e 15 execuções de referência, totalizando 84 execuções.
+
+### Indicadores
+
+Serão analisados o benefício ponderado, a cobertura ponderada média, o tempo computacional e a frequência de execuções que superaram sua solução inicial melhorada.
+
+A frequência de melhorias será calculada por execução completa, não correspondendo à quantidade de perturbações aceitas individualmente.
+
+### Limitações
+
+O estudo piloto possui caráter exploratório. As quantidades reduzidas de sementes e os diferentes limites de iterações impedem conclusões definitivas sobre a superioridade das estratégias de busca local.
+
+A definição dos parâmetros será realizada em atividades posteriores, com maior quantidade de execuções e controle das condições experimentais.
+
+### Preservação dos algoritmos
+
+A implementação não modifica as funções existentes de construção, avaliação, busca local, perturbação ou aceitação do ILS.
+
+### Controle de versão
+
+**Branch:** feat/calibracao-q-ils
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultados
+
+**Lote First/Best:** [preencher]
+
+**Lote de referência:** [preencher]
+
+**Lote 2-Swap:** [preencher]
+
+**Conclusões do piloto:** [registrar após análise dos CSVs]
