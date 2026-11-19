@@ -1,0 +1,10 @@
+Registros completos: 84/84.
+Execucoes ILS avaliadas: 69.
+Alpha = 0.8. Os limites de iteracoes diferem entre 1-Swap e 2-Swap.
+Melhorou inicial = beneficio final do ILS estritamente maior do que o beneficio inicial melhorado.
+Nao equivale a contar cada perturbacao aceita.
+Piloto exploratorio; NAO selecionar q definitivo nem comparar variantes como esforcos equivalentes.
+Desvio padrao vazio quando ha apenas uma semente.
+ils_first: tempo medio entre grupos = 0.461444 segundos
+ils_best: tempo medio entre grupos = 0.714973 segundos
+ils_2swap: tempo medio entre grupos = 31.272564 segundos
