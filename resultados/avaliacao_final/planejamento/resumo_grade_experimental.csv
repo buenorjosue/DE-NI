@@ -1,0 +1,7 @@
+﻿instancia;fase;quantidade_execucoes;metodos;perfis;sementes
+pmed1;A_10_sementes_comuns;120;grasp_2swap,grasp_best,grasp_first,ils_2swap,ils_best,ils_first;2;2101..2110
+pmed1;B_20_sementes_adicionais_first_best;160;grasp_best,grasp_first,ils_best,ils_first;2;2111..2130
+GR150;A_10_sementes_comuns;120;grasp_2swap,grasp_best,grasp_first,ils_2swap,ils_best,ils_first;2;2101..2110
+GR150;B_20_sementes_adicionais_first_best;160;grasp_best,grasp_first,ils_best,ils_first;2;2111..2130
+nova_iguacu;A_10_sementes_comuns;120;grasp_2swap,grasp_best,grasp_first,ils_2swap,ils_best,ils_first;2;2101..2110
+nova_iguacu;B_20_sementes_adicionais_first_best;160;grasp_best,grasp_first,ils_best,ils_first;2;2111..2130

@@ -1,0 +1,83 @@
+{
+  "criado_em": "2026-11-22",
+  "situacao": "PROTOCOLO_PLANEJADO_SEM_EXECUCOES_FINAIS",
+  "atividade_previa": "4.5 aprovada e integrada a main, conforme checklist do responsavel",
+  "perfis_congelados": {
+    "sha256": "afe6ef0f781963eeb92c7ecbc96ff432444ee661deca6032e6fde39857286901",
+    "origem": "perfis_parametros_45.json",
+    "familias": [
+      "grasp_first",
+      "grasp_best",
+      "grasp_2swap",
+      "ils_first",
+      "ils_best",
+      "ils_2swap"
+    ],
+    "perfis": [
+      "compromisso_0_5pp",
+      "maior_qualidade_observada"
+    ]
+  },
+  "escopo": [
+    "pmed1",
+    "GR150",
+    "nova_iguacu"
+  ],
+  "grade": {
+    "fase_A": 360,
+    "fase_B": 480,
+    "total_planejado": 840,
+    "metodo_2swap_sementes_por_perfil_e_instancia": 10,
+    "outros_metodos_sementes_por_perfil_e_instancia": 30
+  },
+  "bloqueios": [
+    "Confirmar fonte canonica Nova Iguacu: foram encontrados arquivos distintos com 91 e 88 pontos, com impactos distintos",
+    "Confirmar p=10, raio=500m e nome do arquivo da instancia Nova Iguacu no repositorio",
+    "Confirmar p=8, raio=80 e parser correto do GR150, sem alteracao semantica da rede",
+    "Verificar p=5, raio=50 na configuracao de pmed1 no repositorio atualizado",
+    "Registrar commit Git, hash do codigo real e ambiente antes das execucoes"
+  ],
+  "fontes_contextuais_nao_sao_snapshot_do_repositorio": {
+    "profiles_45": {
+      "nome_arquivo": "perfis_parametros_45.json",
+      "sha256": "afe6ef0f781963eeb92c7ecbc96ff432444ee661deca6032e6fde39857286901",
+      "bytes": 3140
+    },
+    "decision_45": {
+      "nome_arquivo": "decisao_formal_parametros_atividade_4_5.md",
+      "sha256": "8c743b98f7ea2b0b99ef50a0b42f1716f100729f080ebaf6eede56445822ca7b",
+      "bytes": 9877
+    },
+    "pmed1_benchmark": {
+      "nome_arquivo": "pmed1.txt",
+      "sha256": "31d18cd12703580dad2429ab91ba640f6197e3af0fac366240884e76b33edf3a",
+      "bytes": 2159
+    },
+    "GR150_benchmark": {
+      "nome_arquivo": "GR150.txt",
+      "sha256": "c073b03b9281aff834f11868fd39a2f7b757710155b326734aaa3642bfd7281d",
+      "bytes": 8588
+    },
+    "nova_iguacu_91p_candidato": {
+      "nome_arquivo": "dataset_mclp_nova_iguacu_2024_final_91_pontos - dataset.csv",
+      "sha256": "e74cc98349c8feb66c6bc9dc1ce5cafb33f5114e74eea38ad9acc24f4ead2f69",
+      "bytes": 13770
+    },
+    "nova_iguacu_88p_candidato": {
+      "nome_arquivo": "dataset_mclp_DENI_OFC - dataset.csv",
+      "sha256": "d1547f94652b327c6b6823c2fbf85d1805c9bc641b2eee56695673e7ac1817ce",
+      "bytes": 12270
+    },
+    "TCC_pdf_rascunho": {
+      "nome_arquivo": "TCC.pdf",
+      "sha256": "878b2d977ecdd1ea7cf89ccbd0df12173408ca3d89297ba06dff755af67fbfb3",
+      "bytes": 399783
+    },
+    "experimentos_py_copia_de_contexto": {
+      "nome_arquivo": "experimentos.py",
+      "sha256": "62185abd11e0fec75b691e046d4c6f5daca5b4c6f80920299fafcdff08837c15",
+      "bytes": 10155
+    }
+  },
+  "nota": "Hashes das copias presentes nesta conversa. O hash dos arquivos efetivamente executados no repositorio deve ser registrado antes do primeiro lote."
+}
