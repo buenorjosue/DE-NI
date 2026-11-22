@@ -1,0 +1,48 @@
+DE-NI | Atividade 4.4 | Piloto de 10 iteracoes do ILS
+Data local: 2026-11-21T05:53:40.770223
+Versao do Python: 3.12.10 (tags/v3.12.10:0cc8128, Apr  8 2025, 12:21:36) [MSC v.1943 64 bit (AMD64)]
+Sistema operacional: Windows-11-10.0.26300-SP0
+Processador informado pelo sistema: Intel64 Family 6 Model 165 Stepping 5, GenuineIntel
+Lote: 1swap_10_piloto
+Instancias: ['pmed2', 'pmed6', 'GR100']
+Alpha fixo: 0.8
+Maximo de iteracoes do ILS: 10
+Metodos e valores de q: {'ils_first': [3, 5], 'ils_best': [4, 5]}
+Sementes dos algoritmos: [1301, 1302, 1303, 1304, 1305, 1306, 1307, 1308, 1309, 1310]
+Semente usada apenas para embaralhar: 9445
+Execucoes previstas: 120
+Comparar com o(s) CSV(s) de 5 iteracoes da Atividade 4.4.
+Nao repetir as execucoes de 3 nem de 5 iteracoes.
+Registrar manualmente: commit Git, CPU, RAM e condicoes de execucao.
+Hashes SHA-256 de codigo e benchmarks:
+de5a3dae548a11b8f080b086c28fa2a27c92de4e50cf73d7d2144b275038bdf3  de_ni\analisar_alpha.py
+e950f5b5e1171943f3ffe02b9988f2d61863a816b4a5529a1db5695844de4c57  de_ni\analisar_piloto_grasp.py
+8f704e0d162326b977dc4d3037c6ed0a68fc2a7550b16d2703d8a0b5a54db1be  de_ni\analisar_piloto_ils.py
+5fb10b6af442a23c52eb9a6ce77288bf141f61f3d624bd031cceb61c38c4f550  de_ni\avaliacao.py
+c7578c5e7fef841bc77d2c7e4c259b316de277dbc25665cf267fe14bb94b7dcd  de_ni\benchmarks.py
+be9125438fe7092d7bccbdf49acd6223de3b45a9ea12b27ead59d0dd4060bb21  de_ni\busca_local.py
+ec07dabae811b8c01fa50b8f07988814c7d7192ddd4589776d045f81fab05ef1  de_ni\calibracao_grasp.py
+38c0e5d5b27b116af959691372b710854183f51d17cb690d3a8b708f31b77320  de_ni\calibracao_iteracoes_ils.py
+48192d4a752a81bece8afb9d929c09567aab4af63a0525cce3e7e7807e8b30c2  de_ni\calibracao_iteracoes_ils_10.py
+1034dfb13c73c4650e16e08b2cf751236ce77e73b5c3baa9fe29fa06ae678456  de_ni\calibracao_iteracoes_ils_complemento.py
+d67e9dbd1b8d95b0fc4be094e332c4902bc1781333bcbf8d2fb31c084af683e5  de_ni\calibracao_q_ils.py
+7a06886be52e3995ad194c5f075c59eeeb0876f41c2e0992c86e6677178c993e  de_ni\calibrar_alpha.py
+4676184a0d39be749ce307aeca9edf18c0db1eb25b331e4e9c21fb8eca158fb8  de_ni\cobertura.py
+0652d3c9def270005cc7f4db7fae7fbe38b24bb0421d39b60080d49ebb0c37c7  de_ni\conferencia_2swap.py
+fbbeebe6a1693ec0339bee21b9ef72557a1439eced3c4a4cc44322a9fdf39f31  de_ni\conferencia_ils_2swap_3iter.py
+08a7d6e4cdab4bc1aebc73cfb92a517507b158c75136ea8ffdc5edc3d7c33f6b  de_ni\construcao.py
+8a7ef6947f68541059e3bdd144af5783ca9a5b7015e0a0e36b2981419dd7286a  de_ni\dados.py
+fffbf607e14b8b68640184f250f2c43a1de441f3d0e1dba44fa34ad686a39fed  de_ni\demonstrar_metricas.py
+90375c55dd1a77f1c9f22d3a7bc354b16874013751734ddaed31a4f8581cfda1  de_ni\experimentos.py
+a68bd6ea6ed3695f83fd91612ab833256afbefc3b4365e7ef89b04648908dbc5  de_ni\grasp.py
+8fa37403a053e6a1e35530b341d360bd63382b68299e26c491e9ec57fa74eb9d  de_ni\ils.py
+e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  de_ni\init.py
+9f89022742064065a2498df50a174b64f0ec3e00247dce1d67e632358a97a4ea  de_ni\metricas.py
+cf47fc1481d74dd811b61bc8717255f2e29127f101e02e69a11845e8a7832ae9  de_ni\piloto_grasp.py
+39ffcb15ced527b3d9aca845fd12e673e9c94d45c74a1ef3e5e7ea6711e0eeec  de_ni\piloto_ils.py
+f577ac75cc8be7c8f2da78ce31c4a00344cb4064575b7e184a1b7549b26d1f45  de_ni\principal.py
+4d269cd9fd5de90d115735dbf301e19222279472e4a19d0b92b693fc1f6b5035  de_ni\redes.py
+6f24d3a1db65bfeddf859f4f2900cccaa5dc28bf2ce1728b46495b5a041f7196  de_ni\validacao.py
+d000ae5a62f7d87b2015424526bccd4a52454eedce73e5e6a705d66f1b11a4cd  dados\benchmarks\or_library\pmed2.txt
+aee0f1ea791ea0e106b8be27858925d66cde2416ed178ed7abe4ebf9955722bd  dados\benchmarks\or_library\pmed6.txt
+12b5f95891f1a45110f2c55b321ac5f27ef9a2432ef9a480dc37913a6ff86e8b  dados\benchmarks\galvao_revelle\GR100.txt
