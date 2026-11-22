@@ -1093,3 +1093,234 @@ A implementação não modifica as funções existentes de construção, avalia�
 **Lote 2-Swap:** [preencher]
 
 **Conclusões do piloto:** [registrar após análise dos CSVs]
+
+## Atividade 4.4: Calibração do Número de Iterações do ILS
+
+**Data de início:** 21/11/2026
+
+**Situação:** Em andamento.
+
+### Objetivo
+
+Investigar o efeito do número máximo de iterações da metaheurística ILS sobre a qualidade das soluções encontradas e o esforço computacional necessário.
+
+### Fundamentação
+
+A Atividade 4.3 identificou valores candidatos para a intensidade de perturbação q das variantes First Improvement, Best Improvement e 2-Swap.
+
+Na presente atividade, esses valores serão mantidos fixos durante as comparações, juntamente com alpha igual a 0,8, de forma a investigar especificamente a influência do número de iterações.
+
+### Aproveitamento dos resultados anteriores
+
+Os resultados com três iterações obtidos na Atividade 4.3 serão reutilizados como referência.
+
+As comparações utilizarão instâncias, sementes, alpha, valores de q e estratégias de busca local coincidentes.
+
+Esse procedimento evita a repetição desnecessária de execuções e permite analisar os ganhos marginais de benefício.
+
+### Protocolo inicial
+
+Serão utilizadas as instâncias pmed2, pmed6 e GR100.
+
+Os candidatos de q são:
+
+- ILS First Improvement: q igual a 3 e 5.
+- ILS Best Improvement: q igual a 4 e 5.
+- ILS 2-Swap: q igual a 3 e 5, além de q igual a 1 como referência de menor custo computacional.
+
+O primeiro lote utilizará cinco iterações, alpha igual a 0,8 e sementes de 1301 a 1310 para First e Best, totalizando 120 execuções.
+
+O estudo complementar de 2-Swap será realizado separadamente, devido ao custo computacional observado anteriormente.
+
+### Indicadores
+
+Serão analisados o benefício ponderado, a cobertura ponderada percentual, o tempo computacional em segundos, a frequência de melhorias e os ganhos marginais associados ao aumento de iterações.
+
+A comparação principal utilizará configurações pareadas pela mesma instância, método, alpha, q e semente.
+
+### Preservação dos algoritmos
+
+A lógica original do ILS, incluindo a construção inicial, a perturbação, a busca local e o critério de aceitação estrita, será preservada.
+
+Não serão utilizados métodos exatos nem testes automatizados nesta atividade.
+
+### Controle de versão
+
+**Branch:** feat/calibracao-iteracoes-ils
+
+**Arquivo adicionado:** de_ni/calibracao_iteracoes_ils.py
+
+**Commit inicial:** [preencher]
+
+**Pull Request:** [preencher]
+
+### Resultados
+
+**Primeiro lote de cinco iterações:** [preencher após execução]
+
+**Comparação entre três e cinco iterações:** [preencher após análise]
+
+**Conclusões preliminares:** [preencher após análise]
+
+## Atividade 4.5: Consolidação e Seleção dos Parâmetros das Metaheurísticas
+
+**Data de início:** 22/11/2026
+
+**Situação:** Em andamento.
+
+### Encerramento da Atividade 4.4
+
+A calibração do número de iterações do ILS foi concluída, contemplando os limites de três, cinco, dez e 25 iterações para as variantes First Improvement e Best Improvement, e três, cinco e dez iterações para a variante 2-Swap, com orçamento computacional específico.
+
+Os resultados experimentais foram conferidos e documentados. A decisão de não ampliar automaticamente o limite para 50 iterações foi fundamentada nos ganhos marginais de cobertura e no aumento do esforço computacional.
+
+O desenvolvimento foi registrado em commits enviados ao repositório remoto. O Pull Request correspondente foi encaminhado para revisão.
+
+### Objetivo da Atividade 4.5
+
+Consolidar os resultados das calibrações anteriores, verificar a influência do parâmetro alpha no ILS e estabelecer critérios explícitos para a seleção das configurações das metaheurísticas GRASP e ILS que serão utilizadas na avaliação posterior.
+
+### Resultados disponíveis
+
+A calibração do GRASP investigou as variantes First Improvement, Best Improvement e 2-Swap, considerando intensidades de aleatoriedade alpha iguais a 0,5, 0,8 e 0,9.
+
+A calibração do ILS investigou a intensidade de perturbação q e o número de iterações, mantendo alpha igual a 0,8.
+
+Os resultados disponíveis indicam diferenças entre as configurações de maior cobertura ponderada média e aquelas de menor custo computacional.
+
+A seleção final deve considerar essas duas dimensões, sem afirmar otimalidade global.
+
+### Análise de sensibilidade de alpha
+
+Antes de consolidar os parâmetros do ILS, será realizado um estudo complementar de sensibilidade do alpha.
+
+Serão utilizadas as instâncias pmed2, pmed6 e GR100, dez iterações e as sementes de 1301 a 1310.
+
+Para o ILS First Improvement, serão avaliados q igual a 3 e 5. Para o ILS Best Improvement, serão avaliados q igual a 4 e 5.
+
+Os valores de alpha investigados serão 0,5, 0,8 e 0,9. Os resultados de alpha igual a 0,8 já disponíveis na Atividade 4.4 serão reutilizados.
+
+Serão executadas 240 novas configurações, organizadas em dois lotes de 120 execuções.
+
+As comparações considerarão a cobertura ponderada média, os benefícios, a variabilidade, as diferenças pareadas por semente, o comportamento individual das instâncias e o tempo computacional.
+
+O ILS 2-Swap será avaliado separadamente quanto à necessidade e à viabilidade de um estudo adicional de alpha.
+
+### Critério de seleção
+
+Será utilizada como referência a regra de compromisso entre cobertura e tempo aplicada anteriormente na calibração do GRASP, considerando tolerância de 0,5 ponto percentual em relação à melhor cobertura média por variante.
+
+Será apresentada também uma análise de sensibilidade a tolerâncias menores, para demonstrar como o critério influencia a configuração selecionada.
+
+Os parâmetros de maior qualidade média e os parâmetros de compromisso entre qualidade e tempo serão documentados separadamente.
+
+A escolha definitiva será realizada apenas após a análise de sensibilidade e a consolidação das evidências.
+
+### Preservação dos experimentos finais
+
+As instâncias pmed2, pmed6 e GR100 permanecem destinadas à calibração.
+
+As demais instâncias previstas no planejamento experimental serão preservadas para a avaliação posterior. Seus resultados não serão utilizados para modificar os parâmetros selecionados.
+
+### Preservação da implementação
+
+Não serão realizadas alterações na construção gulosa randomizada, nas buscas locais, na perturbação, no critério de aceitação estrita do ILS ou nos procedimentos originais de avaliação.
+
+A presente atividade utilizará apenas módulos de orquestração experimental e análise de resultados.
+
+### Controle de versão
+
+**Branch planejada:** feat/consolidacao-parametros
+
+**Novo módulo:** de_ni/sensibilidade_alpha_ils_45.py
+
+**Primeiro lote:** alpha05_1swap_piloto, com 120 execuções.
+
+**Commit inicial:** [preencher]
+
+**Pull Request:** [preencher]
+
+**Próxima ação:** Verificar o encerramento do Pull Request da Atividade 4.4, preparar a nova branch e executar o primeiro lote de sensibilidade de alpha.
+
+### Atividade 4.5: Análise inicial da sensibilidade do alpha no ILS
+
+**Data:** 22/11/2026
+
+**Situação:** Primeiro lote concluído e analisado. Segundo lote pendente.
+
+Foi concluído o lote de sensibilidade do alpha igual a 0,5 para as variantes ILS First Improvement e Best Improvement, utilizando as instâncias pmed2, pmed6 e GR100.
+
+O protocolo manteve dez iterações, sementes de 1301 a 1310, q igual a 3 e 5 para First e q igual a 4 e 5 para Best.
+
+Foram executadas 120 novas configurações, comparadas de forma pareada aos 120 registros equivalentes de alpha igual a 0,8 obtidos na Atividade 4.4.
+
+A conferência identificou todas as combinações esperadas, sem duplicações. Os benefícios, conjuntos de demandas cobertas e indicadores de cobertura dos 240 registros foram recalculados independentemente a partir dos benchmarks originais, sem divergências.
+
+A cobertura ponderada média geral foi de aproximadamente 77,265% para alpha igual a 0,5 e 77,267% para alpha igual a 0,8, com diferença de aproximadamente 0,0025 ponto percentual em favor de alpha igual a 0,8.
+
+Nas 120 comparações pareadas, alpha igual a 0,5 produziu benefício superior em 13 casos, houve 90 empates e alpha igual a 0,8 foi superior em 17 casos.
+
+O comportamento variou conforme a estratégia de busca local e a intensidade de perturbação. No ILS Best com q igual a 5, alpha igual a 0,5 apresentou cobertura média superior à de alpha igual a 0,8.
+
+O tempo computacional médio foi de aproximadamente 2,403 segundos com alpha igual a 0,5 e 2,094 segundos com alpha igual a 0,8. Como os resultados foram obtidos em lotes distintos, a interpretação da diferença temporal considera possíveis variações nas condições de execução.
+
+Os resultados não justificam, isoladamente, a substituição de alpha igual a 0,8 por alpha igual a 0,5.
+
+Foi decidido executar o lote de alpha igual a 0,9, mantendo as mesmas instâncias, sementes, intensidades de perturbação e número de iterações.
+
+Os algoritmos GRASP e ILS permaneceram inalterados.
+
+**Arquivo original analisado:** sensibilidade_alpha_ils_alpha05_1swap_piloto_20261122_020016_379387.csv
+
+**Branch:** feat/consolidacao-parametros
+
+**Próximo passo:** Executar o lote alpha09_1swap_piloto, com 120 configurações, e realizar a comparação conjunta dos três valores de alpha.
+
+### Atividade 4.5: Seleção formal dos parâmetros GRASP e ILS
+
+**Data:** 22/11/2026
+
+**Situação:** Seleção técnica concluída. Formalização no GitHub pendente.
+
+Foram consolidadas 72 configurações principais das seis variantes GRASP First Improvement, GRASP Best Improvement, GRASP 2-Swap, ILS First Improvement, ILS Best Improvement e ILS 2-Swap.
+
+A análise utilizou exclusivamente as instâncias de calibração pmed2, pmed6 e GR100.
+
+**Critério oficial:** para cada variante, identificar a maior cobertura ponderada percentual média e considerar elegíveis as configurações que apresentem cobertura até 0,5 ponto percentual abaixo desse valor. Entre as configurações elegíveis, selecionar aquela com menor tempo computacional médio observado.
+
+As configurações selecionadas foram:
+
+| Variante | Alpha | q | Iterações |
+|---|---:|---:|---:|
+| GRASP First | 0,9 | N/A | 5 |
+| GRASP Best | 0,9 | N/A | 5 |
+| GRASP 2-Swap | 0,9 | N/A | 1 |
+| ILS First | 0,8 | 5 | 3 |
+| ILS Best | 0,8 | 5 | 5 |
+| ILS 2-Swap | 0,8 | 1 | 3 |
+
+Foram preservadas separadamente as configurações de maior cobertura ponderada média observada, permitindo avaliar os métodos também sob um orçamento computacional maior.
+
+Realizou-se análise de sensibilidade do critério de seleção para tolerâncias de 0,25 e 0,1 ponto percentual. Os resultados demonstraram que o limite de tolerância pode alterar os parâmetros selecionados.
+
+A validação de alpha do ILS Best foi incorporada à seleção. O valor alpha 0,9, com q igual a 5 e 25 iterações, apresentou a maior cobertura média observada nessa variante, aproximadamente 77,645%. Entretanto, a comparação pareada com alpha 0,8 não demonstrou superioridade consistente.
+
+A seleção foi realizada separadamente para cada variante e respeitou as diferenças de amostragem entre First, Best e 2-Swap.
+
+Os tempos computacionais foram interpretados como medições das campanhas experimentais, sem atribuir diferenças entre lotes exclusivamente aos parâmetros.
+
+A implementação original do GRASP e do ILS foi preservada. Não foram modificadas a construção gulosa randomizada adaptativa, a busca local, a perturbação, a avaliação de benefícios ou a aceitação estrita de melhorias.
+
+A seleção não representa demonstração de otimalidade global e não garante desempenho equivalente nas instâncias reservadas.
+
+As instâncias de avaliação final permanecerão separadas da calibração. Seus resultados não serão utilizados para ajustar posteriormente os parâmetros congelados.
+
+**Branch:** feat/consolidacao-parametros
+
+**Documento formal:** docs/decisao_formal_parametros_atividade_4_5.md
+
+**Commit:** [preencher]
+
+**Pull Request:** [preencher]
+
+**Próxima etapa:** congelar as configurações após revisão e preparar os experimentos finais do TCC.
