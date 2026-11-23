@@ -1,0 +1,32 @@
+DE-NI | AVALIACAO FINAL | orquestrador retomavel
+Iniciado em: 2026-11-22T19:11:07
+Sublote: fase=B_20_sementes_adicionais_first_best; instancia=nova_iguacu; metodo=grasp_first; perfil=maior_qualidade_observada
+Novas execucoes previstas: 20; anteriores reconhecidas no inicio do grupo: 420
+Sementes: 2122,2114,2120,2115,2124,2116,2126,2119,2128,2130,2113,2125,2117,2121,2111,2112,2123,2118,2127,2129
+Python: 3.12.0 (tags/v3.12.0:0fb18b0, Oct  2 2023, 13:03:39) [MSC v.1935 64 bit (AMD64)]
+Sistema: Windows-11-10.0.26300-SP0
+Processador: Intel64 Family 6 Model 165 Stepping 5, GenuineIntel
+Git commit: 1e7a9eea89eadbda17671e98dc82c51df16a6ee7
+Git branch: feat/avaliacao-final
+Sem alteracoes em algoritmos, parametros ou matriz planejada.
+SHA-256 de fontes:
+d1547f94652b327c6b6823c2fbf85d1805c9bc641b2eee56695673e7ac1817ce  dados\dataset_deni.csv
+5fb10b6af442a23c52eb9a6ce77288bf141f61f3d624bd031cceb61c38c4f550  de_ni\avaliacao.py
+2296d3dd926d462d7c52b151dae60d1c5dbc0cc93e193ca04ca5223945b82988  de_ni\avaliacao_final_lotes_grandes.py
+c7578c5e7fef841bc77d2c7e4c259b316de277dbc25665cf267fe14bb94b7dcd  de_ni\benchmarks.py
+be9125438fe7092d7bccbdf49acd6223de3b45a9ea12b27ead59d0dd4060bb21  de_ni\busca_local.py
+4676184a0d39be749ce307aeca9edf18c0db1eb25b331e4e9c21fb8eca158fb8  de_ni\cobertura.py
+08a7d6e4cdab4bc1aebc73cfb92a517507b158c75136ea8ffdc5edc3d7c33f6b  de_ni\construcao.py
+8a7ef6947f68541059e3bdd144af5783ca9a5b7015e0a0e36b2981419dd7286a  de_ni\dados.py
+90375c55dd1a77f1c9f22d3a7bc354b16874013751734ddaed31a4f8581cfda1  de_ni\experimentos.py
+a68bd6ea6ed3695f83fd91612ab833256afbefc3b4365e7ef89b04648908dbc5  de_ni\grasp.py
+8fa37403a053e6a1e35530b341d360bd63382b68299e26c491e9ec57fa74eb9d  de_ni\ils.py
+9f89022742064065a2498df50a174b64f0ec3e00247dce1d67e632358a97a4ea  de_ni\metricas.py
+4d269cd9fd5de90d115735dbf301e19222279472e4a19d0b92b693fc1f6b5035  de_ni\redes.py
+538ba8589e8cbd76276e90f4f79aadc2285e11af6c252003b05e141adcadf13d  resultados\avaliacao_final\planejamento\matriz_execucoes_planejadas_840.csv
+afe6ef0f781963eeb92c7ecbc96ff432444ee661deca6032e6fde39857286901  resultados\avaliacao_final\planejamento\perfis_parametros_45_congelados.json
+ATENCAO: a ausencia de EXECUCAO_CONCLUIDA indica sublote incompleto.
+EXECUCAO_CONCLUIDA
+Terminado em: 2026-11-22T19:12:58
+CSV_SHA256: ace8b5b6f8c4ddf785595b7114f9e3ca19464c1f9bd3333b0681271c4de06c32
+Registros: 20

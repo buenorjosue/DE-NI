@@ -1324,3 +1324,45 @@ As instâncias de avaliação final permanecerão separadas da calibração. Seu
 **Pull Request:** [preencher]
 
 **Próxima etapa:** congelar as configurações após revisão e preparar os experimentos finais do TCC.
+
+### Avaliação final: consolidação das primeiras 520 execuções
+
+**Data:** 22/11/2026
+
+Foram consolidados os resultados das primeiras 520 execuções da avaliação experimental final do DE-NI, nas instâncias pmed1, GR150 e Nova Iguaçu.
+
+A análise compreendeu 30 arquivos CSV e 30 arquivos TXT, todos com execução concluída e hashes correspondentes.
+
+As 520 configurações foram identificadas na matriz experimental pré-registrada de 840 execuções, sem duplicações ou divergências de parâmetros.
+
+Os benefícios, percentuais, conjuntos de demandas cobertas e demais indicadores foram recalculados independentemente, sem divergências.
+
+Nas 260 comparações pareadas entre os perfis de compromisso e maior qualidade, os benefícios foram equivalentes.
+
+Permanecem 320 execuções, sendo 80 das variantes 2-Swap no GR150 e em Nova Iguaçu e 240 no pmed1.
+
+A execução complementar do pmed1 permanece bloqueada até a formalização da política de tratamento de arestas repetidas.
+
+Os parâmetros congelados e os algoritmos GRASP e ILS permanecem inalterados. Os resultados da avaliação final não serão utilizados para recalibração.
+
+### Avaliação final: conclusão dos lotes 2-Swap em GR150 e Nova Iguaçu
+
+**Data da coleta:** 22/11/2026
+
+Foram concluídas mais 80 execuções, abrangendo os perfis de compromisso e de maior qualidade de GRASP 2-Swap e ILS 2-Swap nas instâncias GR150 e Nova Iguaçu (88 pontos), com sementes de 2101 a 2110. A coleta totaliza 600 das 840 configurações previstas.
+
+Os oito sublotes contêm dez registros cada, têm marcador `EXECUCAO_CONCLUIDA`, hashes SHA-256 consistentes entre CSV e TXT e não apresentam duplicações de configurações. As soluções foram conferidas independentemente em relação aos pesos, instalações selecionadas, demandas cobertas, benefícios e percentuais; em Nova Iguaçu, também foram verificados os custos de implantação. Não foram identificadas divergências.
+
+O GRASP 2-Swap no GR150 apresentou cobertura média de 64,930% no perfil de compromisso e 65,165% no de maior qualidade, com tempo médio de 25,024 s e 166,503 s, respectivamente. Nas dez comparações pareadas, ocorreram seis vitórias de qualidade, dois empates e duas vitórias de compromisso.
+
+O ILS 2-Swap no GR150 apresentou 65,350% nos dois perfis, com tempos médios de 114,725 s e 406,430 s. Em Nova Iguaçu, as duas variantes 2-Swap alcançaram 52,528% em ambos os perfis, com diferenças apenas de tempo.
+
+Na consolidação dos 600 resultados, GR150 e Nova Iguaçu completaram 280 execuções cada, enquanto pmed1 mantém 40 execuções concluídas e 240 pendentes. Todas as configurações e os parâmetros originalmente congelados foram preservados.
+
+**Pendência metodológica:** a leitura de arestas repetidas no pmed1 utiliza a última ocorrência, o que difere da política de manter o menor comprimento. Antes de liberar as execuções pendentes, é necessário registrar a convenção adotada, as consequências para comparabilidade com a OR-Library e eventual decisão de revisão. Não alterar silenciosamente os arquivos brutos, os dados ou os algoritmos.
+
+**Branch:** `feat/avaliacao-final`
+
+**Commit de referência da execução:** `1e7a9eea89eadbda17671e98dc82c51df16a6ee7`
+
+**Próxima ação:** formalizar a decisão de pré-processamento do pmed1, completar a coleta conforme o protocolo aprovado e realizar a auditoria final da matriz de 840 configurações.
