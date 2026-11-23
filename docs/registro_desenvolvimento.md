@@ -1411,3 +1411,46 @@ A implementação e os parâmetros congelados foram preservados. As instâncias 
 **PR:** [preencher]
 
 **Situação:** coleta e auditoria numérica concluídas. Pendentes a conferência funcional manual do software, a revisão documental do repositório e a definição do escopo de construção e buscas locais isoladas previsto no TCC.
+
+# Registro de Aceitação Funcional do DE-NI
+
+**Data:** 23/11/2026
+
+**Situação:** Verificação funcional concluída, aguardando integração à branch principal.
+
+## Funcionalidades verificadas
+
+- Inicialização da interface gráfica em Python 3.12 com Tkinter.
+- Exibição das seis instâncias disponíveis.
+- Seleção de algoritmo, perfil congelado e semente aleatória.
+- Validação dos dados de entrada.
+- Execução do GRASP First Improvement no cenário oficial de Nova Iguaçu, com 88 pontos.
+- Exibição de benefício ponderado, coberturas, tempo computacional, custo de implantação, instalações selecionadas e demandas cobertas.
+- Geração automática dos resultados em CSV e TXT.
+- Exportação de CSV pela interface gráfica.
+- Correção da acentuação dos textos em português.
+- Funcionamento alternativo pelo terminal.
+
+## Avaliação experimental
+
+A grade experimental congelada foi integralmente executada, totalizando 840 registros nas instâncias pmed1, GR150 e Nova Iguaçu.
+
+Os arquivos brutos e os resultados consolidados foram conferidos. Os algoritmos e os parâmetros permaneceram preservados.
+
+## Limitações documentadas
+
+A interpretação de arestas repetidas do pmed1 mantém a última ocorrência, conforme decisão metodológica registrada.
+
+As soluções encontradas são heurísticas e não representam comprovação de otimalidade global.
+
+A interface gráfica é um recurso de interação com os algoritmos existentes e não substitui a avaliação experimental.
+
+## Encerramento
+
+Considerando as funcionalidades verificadas, a calibração, a avaliação experimental e a documentação produzida, o DE-NI encontra-se apto à revisão final e à integração na branch principal.
+
+**Branch:** feat/avaliacao-final
+
+**Pull Request:** [preencher após abertura]
+
+**Resultado da revisão:** [preencher após aprovação]
