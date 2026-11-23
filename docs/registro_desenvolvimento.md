@@ -1366,3 +1366,48 @@ Na consolidação dos 600 resultados, GR150 e Nova Iguaçu completaram 280 execu
 **Commit de referência da execução:** `1e7a9eea89eadbda17671e98dc82c51df16a6ee7`
 
 **Próxima ação:** formalizar a decisão de pré-processamento do pmed1, completar a coleta conforme o protocolo aprovado e realizar a auditoria final da matriz de 840 configurações.
+
+### Avaliação final: decisão sobre arestas repetidas no pmed1
+
+**Data:** 22/11/2026
+
+**Decisão:** Manter a convenção de leitura de arestas repetidas originalmente implementada no DE-NI.
+
+Durante a auditoria da avaliação final, foi identificado que o benchmark pmed1 contém arestas repetidas com comprimentos diferentes.
+
+A implementação de `criar_matriz_distancias` registra o comprimento da última ocorrência de cada aresta, sobrescrevendo ocorrências anteriores.
+
+Foi constatado que essa convenção pode produzir resultados de cobertura diferentes daqueles obtidos ao preservar o menor comprimento entre arestas repetidas.
+
+Após a análise dessa diferença, decidiu-se preservar a implementação original, mantendo a consistência do processamento empregado nas etapas de calibração e avaliação do DE-NI.
+
+Não serão modificados os leitores, as funções de construção, as buscas locais, o GRASP, o ILS ou os parâmetros previamente congelados.
+
+Os resultados do pmed1 serão apresentados como resultados da rede interpretada pela implementação atual do DE-NI.
+
+**Limitação metodológica:** Esses resultados não devem ser tratados automaticamente como equivalentes aos resultados da interpretação canônica do benchmark OR-Library, nem comparados diretamente com valores publicados que utilizem outra política para arestas paralelas.
+
+Os CSVs originais já produzidos serão preservados, sem alterações.
+
+Com essa decisão documentada, ficam autorizadas as execuções restantes do pmed1 previstas na matriz experimental de 840 configurações.
+
+### Avaliação final: encerramento da coleta e auditoria integral
+
+**Data:** 22/11/2026 (registros experimentais).
+
+Foram concluídas as 840 execuções da matriz pré-registrada: 360 na Fase A, com seis variantes e dez sementes comuns por instância e perfil, e 480 na Fase B, com vinte sementes adicionais para as quatro variantes First e Best. Foram contabilizados 280 resultados para cada instância: pmed1, GR150 e Nova Iguaçu com 88 pontos.
+
+O pacote `brutos.rar` incluiu 54 pares de CSV/TXT. Todos apresentaram marcador de conclusão, contagem e hash SHA-256 corretos. A conferência da matriz identificou as 840 chaves previstas, sem duplicações ou ausências. Recalcularam-se as coberturas, os benefícios, a quantidade de instalações e o custo de Nova Iguaçu, sem divergências.
+
+Nas 420 comparações pareadas entre os perfis de compromisso e maior qualidade, ocorreram 412 empates, seis vitórias do perfil de maior qualidade e duas do compromisso. As diferenças ocorreram apenas no GR150 com GRASP 2-Swap. Os resultados são descritivos e não estabelecem otimalidade global.
+
+No pmed1, manteve-se a política de sobrescrever a aresta paralela pela última ocorrência, conforme decisão registrada antes das execuções restantes. A interpretação não é automaticamente comparável à que preserva a menor distância direta.
+
+A implementação e os parâmetros congelados foram preservados. As instâncias de avaliação final não foram utilizadas para recalibração.
+
+**Branch:** `feat/avaliacao-final`  
+**Relatório:** `docs/relatorio_consolidado_avaliacao_final_840.md`  
+**Commit:** [preencher]  
+**PR:** [preencher]
+
+**Situação:** coleta e auditoria numérica concluídas. Pendentes a conferência funcional manual do software, a revisão documental do repositório e a definição do escopo de construção e buscas locais isoladas previsto no TCC.
