@@ -1,0 +1,2 @@
+﻿instancia;grupo;arquivo;leitura_gr_provisoria;total_demandas;p;raio;unidade_raio;metodo;semente;alpha;iteracoes;q;beneficio;peso_total;quantidade_coberta;cobertura_simples;cobertura_ponderada;custo_implantacao;tempo_segundos;ids_selecionados;ids_cobertos
+nova_iguacu;nova_iguacu;dataset_deni.csv;;88;10;500;m;grasp_first;42;0.9;5;;1661.3;3162.7;35;39.77272727272727272727272727;52.52790337369968697631770323;57041.00;0.29698939999798313;12 14 16 18 29 52 56 70 73 81;3 7 8 12 14 16 18 19 20 23 24 26 29 38 43 47 52 55 56 57 59 61 66 68 70 71 72 73 74 78 80 81 83 85 88

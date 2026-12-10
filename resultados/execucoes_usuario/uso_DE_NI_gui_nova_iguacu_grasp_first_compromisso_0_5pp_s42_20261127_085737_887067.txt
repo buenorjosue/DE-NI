@@ -1,0 +1,17 @@
+DE-NI | Execucao individual pela interface grafica
+Gerado em: 2026-11-27T08:57:38
+Instancia: nova_iguacu
+Metodo: grasp_first
+Perfil: compromisso_0_5pp
+Semente: 42
+Alpha: 0.9
+Iteracoes: 5
+q: None
+Git branch: main
+Git commit: 237e4d53fdf52f03934def933ee6216cf18948fe
+Python: 3.12.0
+Sistema: Windows-11-10.0.26300-SP0
+SHA-256 dados: d1547f94652b327c6b6823c2fbf85d1805c9bc641b2eee56695673e7ac1817ce
+SHA-256 parametros: afe6ef0f781963eeb92c7ecbc96ff432444ee661deca6032e6fde39857286901
+SHA-256 CSV: 06097b6d2d2e04437523537fcc5df5ff078baf20ccd1e35c1402d9233a81c23c
+EXECUCAO_CONCLUIDA
