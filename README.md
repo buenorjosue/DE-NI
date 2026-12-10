@@ -133,8 +133,6 @@ Os módulos de calibração e os arquivos experimentais permanecem preservados e
 
 A avaliação final utilizou **840 execuções** nas três instâncias reservadas, comparando seis variantes e dois perfis. First Improvement e Best Improvement tiveram 30 sementes por instância e perfil; 2-Swap teve dez. A coleta foi concluída e os registros foram auditados, sem combinações ausentes ou duplicadas.
 
-Consulte `docs/relatorio_consolidado_avaliacao_final_840.md`, quando incorporado ao repositório, e os arquivos derivados de análise da avaliação final. Os CSVs e TXTs originais devem ser preservados para rastreabilidade.
-
 ## Limitações e interpretação dos resultados
 
 - **Arestas repetidas em `pmed1`:** a implementação mantém o comprimento da **última ocorrência** da aresta, conforme decisão metodológica registrada. Esses resultados não devem ser equiparados automaticamente aos de outra convenção, como preservar o menor comprimento entre arestas paralelas.
@@ -147,7 +145,5 @@ Consulte `docs/relatorio_consolidado_avaliacao_final_840.md`, quando incorporado
 ## Verificação manual e desenvolvimento
 
 Antes de encerrar uma alteração, verifique a abertura da interface, a validação das fontes, uma execução curta, os indicadores e a exportação CSV. Confira ainda a integridade dos parâmetros congelados e dos resultados experimentais, sem modificar o núcleo para adequar resultados.
-
-Histórico de decisões e checkpoints: `docs/registro_desenvolvimento.md`.
 
 **Tecnologias:** Python 3.12, Tkinter/ttk, Visual Studio Code e Git/GitHub Desktop.
