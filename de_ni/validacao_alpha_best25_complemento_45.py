@@ -1,13 +1,3 @@
-"""DE-NI | Atividade 4.5 | Complemento de alpha=0.9 no ILS Best, 25 iteracoes.
-
-Utilizacao a partir da raiz do repositorio (Python 3.12):
-  py -3.12 -m de_ni.validacao_alpha_best25_complemento_45 --plano
-  py -3.12 -m de_ni.validacao_alpha_best25_complemento_45 best_q5_alpha09_25_restantes
-
-Somente sementes 1311 a 1330 (20 por instancia; 60 execucoes).
-A referencia alpha=0.8 com 30 sementes esta na Atividade 4.4.
-Nao altera os algoritmos de otimizacao e nao repete o piloto com 1301..1310.
-"""
 from __future__ import annotations
 import argparse
 import hashlib

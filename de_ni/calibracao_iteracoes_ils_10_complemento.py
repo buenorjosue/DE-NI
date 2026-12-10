@@ -1,15 +1,3 @@
-"""DE-NI | Atividade 4.4: complemento de 10 iteracoes do ILS.
-
-A partir da raiz do repositorio, no Python 3.12:
-    py -3.12 -m de_ni.calibracao_iteracoes_ils_10_complemento --plano
-    py -3.12 -m de_ni.calibracao_iteracoes_ils_10_complemento 1swap_10_parte2
-
-Execute primeiro 1swap_10_parte2 e analise seus resultados.
-O lote 2swap_10_restantes so deve ser executado apos decisao metodologica.
-Nenhum dos algoritmos e modificado por este modulo.
-As referencias de 5 iteracoes existentes nao serao repetidas.
-"""
-
 import argparse
 import hashlib
 import platform

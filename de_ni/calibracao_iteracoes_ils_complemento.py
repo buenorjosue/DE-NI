@@ -1,14 +1,3 @@
-"""DE-NI | Atividade 4.4: completa as cinco iteracoes do ILS.
-
-Uso, a partir da raiz do repositorio:
-    py -3.12 -m de_ni.calibracao_iteracoes_ils_complemento --plano
-    py -3.12 -m de_ni.calibracao_iteracoes_ils_complemento 1swap_5_parte2
-    py -3.12 -m de_ni.calibracao_iteracoes_ils_complemento 2swap_5_restantes
-
-Nao repete as execucoes de cinco iteracoes ja feitas na Atividade 4.4.
-Nao modifica os algoritmos de construcao, perturbacao, busca ou aceitacao.
-"""
-
 import argparse
 import hashlib
 import platform

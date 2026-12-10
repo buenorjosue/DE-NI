@@ -1,15 +1,3 @@
-"""DE-NI | Atividade 4.5 | Verificacao focalizada de alpha no ILS Best.
-
-Executar a partir da raiz do repositorio DE-NI, com Python 3.12:
-
-    py -3.12 -m de_ni.validacao_alpha_best25_45 --plano
-    py -3.12 -m de_ni.validacao_alpha_best25_45 best_q5_alpha09_25_piloto
-
-Este lote executa apenas 30 configuracoes novas com alpha=0.9,
-ILS Best, q=5, 25 iteracoes, sementes 1301..1310 e 3 instancias.
-A referencia alpha=0.8 ja existe no piloto de 25 iteracoes da Atividade 4.4.
-Nao repetir a referencia e nao alterar os algoritmos originais.
-"""
 from __future__ import annotations
 
 import argparse

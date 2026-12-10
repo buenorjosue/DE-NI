@@ -1,11 +1,3 @@
-"""DE-NI | Atividade 4.3: conferencia do custo do ILS 2-Swap com 3 iteracoes.
-
-Execute a partir da raiz do repositorio:
-    py -3.12 -m de_ni.conferencia_ils_2swap_3iter
-
-Este modulo nao modifica os algoritmos e utiliza os modulos experimentais existentes.
-"""
-
 import hashlib
 import platform
 import random

@@ -1,15 +1,3 @@
-"""DE-NI | Atividade 4.4.1: inicio da calibracao de iteracoes do ILS.
-
-Executar a partir da raiz do repositorio, no Python 3.12:
-    py -3.12 -m de_ni.calibracao_iteracoes_ils --plano
-    py -3.12 -m de_ni.calibracao_iteracoes_ils 1swap_5_parte1
-    py -3.12 -m de_ni.calibracao_iteracoes_ils 2swap_5_piloto
-
-Reutiliza as 3 iteracoes e as sementes 1301... existentes da Atividade 4.3
-como referencia para as comparacoes pareadas; nao as executa novamente.
-Nao altera os algoritmos nem executa testes automatizados.
-"""
-
 import argparse
 import hashlib
 import platform

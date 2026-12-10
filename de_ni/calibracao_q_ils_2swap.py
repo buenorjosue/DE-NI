@@ -1,15 +1,3 @@
-"""DE-NI | Atividade 4.3: calibracao complementar de q para ILS 2-Swap.
-
-Execute a partir da pasta raiz do repositorio:
-    py -3.12 -m de_ni.calibracao_q_ils_2swap q135_restantes
-    py -3.12 -m de_ni.calibracao_q_ils_2swap q24_completo
-
-Pressuposto: o CSV do piloto de 3 iteracoes ja contem q=1,3,5,
-com sementes 1301 e 1302, em pmed2, pmed6 e GR100.
-
-Este modulo executa apenas configuracoes faltantes, sem alterar o ILS.
-"""
-
 import argparse
 import hashlib
 import platform

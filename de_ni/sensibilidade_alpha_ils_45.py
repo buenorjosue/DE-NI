@@ -1,16 +1,3 @@
-"""DE-NI | Atividade 4.5 | Sensibilidade de alpha no ILS First/Best.
-
-Executar na raiz do repositorio, com Python 3.12:
-
-    py -3.12 -m de_ni.sensibilidade_alpha_ils_45 --plano
-    py -3.12 -m de_ni.sensibilidade_alpha_ils_45 alpha05_1swap_piloto
-    py -3.12 -m de_ni.sensibilidade_alpha_ils_45 alpha09_1swap_piloto
-
-ATENCAO: a referencia alpha=0.8 e as sementes 1301..1310 com
-10 iteracoes JA ESTAO nos CSVs da Atividade 4.4. Nao as repetir.
-Cada lote aqui possui 120 execucoes. Os lotes sao independentes.
-Este arquivo apenas orquestra experimentos. Nao altera os algoritmos.
-"""
 from __future__ import annotations
 
 import argparse

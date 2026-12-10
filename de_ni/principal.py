@@ -1,16 +1,3 @@
-"""Ponto de entrada em terminal do DE-NI.
-
-Este modulo apresenta um fluxo de uso simples sem modificar algoritmos.
-As execucoes utilizam exclusivamente os parametros congelados da
-Atividade 4.5 e salvam seus resultados fora da avaliacao final.
-
-Na raiz do repositorio:
-    py -3.12 -m de_ni.principal --listar
-    py -3.12 -m de_ni.principal --validar
-    py -3.12 -m de_ni.principal --instancia nova_iguacu --validar
-    py -3.12 -m de_ni.principal --instancia nova_iguacu --metodo grasp_first \
-        --perfil compromisso_0_5pp --semente 42 --executar
-"""
 from __future__ import annotations
 
 import argparse

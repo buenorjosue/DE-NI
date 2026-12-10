@@ -1,13 +1,3 @@
-"""DE-NI | Atividade 4.3.2: calibracao gradual da perturbacao q do ILS.
-
-Uso no diretorio raiz do repositorio:
-    py -3.12 -m de_ni.calibracao_q_ils 1swap_parte1
-    py -3.12 -m de_ni.calibracao_q_ils 1swap_parte2
-
-Este modulo executa apenas ILS First e ILS Best, sem alterar os
-algoritmos e sem executar testes automatizados.
-"""
-
 import argparse
 import hashlib
 import platform

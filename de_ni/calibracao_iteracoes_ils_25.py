@@ -1,14 +1,3 @@
-"""DE-NI | Atividade 4.4 | Piloto de 25 iteracoes do ILS First e Best.
-
-Executar a partir da raiz do repositorio (Python 3.12):
-
-    py -3.12 -m de_ni.calibracao_iteracoes_ils_25 --plano
-    py -3.12 -m de_ni.calibracao_iteracoes_ils_25 1swap_25_piloto
-
-O piloto usa as mesmas sementes, instancias, alpha e q das execucoes
-com 3, 5 e 10 iteracoes. Nenhum algoritmo e alterado.
-"""
-
 from __future__ import annotations
 
 import argparse

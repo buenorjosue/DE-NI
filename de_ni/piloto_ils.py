@@ -1,13 +1,3 @@
-"""DE-NI | Atividade 4.3.1: piloto da intensidade de perturbacao q.
-
-Execucao (pasta raiz do repositorio):
-    py -3.12 -m de_ni.piloto_ils 1swap
-    py -3.12 -m de_ni.piloto_ils base
-    py -3.12 -m de_ni.piloto_ils 2swap
-
-Reutiliza os algoritmos existentes. Nao altera ILS, GRASP nem as buscas locais.
-"""
-
 import argparse
 import hashlib
 import platform

@@ -1,13 +1,3 @@
-"""Interface grafica Tkinter para uso individual do DE-NI.
-
-Mantem intactos GRASP, ILS, buscas locais, dados e parametros congelados.
-Reutiliza de_ni.principal (validacao) e de_ni.experimentos (execucao).
-
-Na raiz do repositorio:
-    py -3.12 -m de_ni.interface_grafica
-
-Dependencias: biblioteca padrao do Python 3.12 (Tkinter/ttk).
-"""
 from __future__ import annotations
 
 import csv

@@ -1,24 +1,3 @@
-"""DE-NI | Orquestrador retomavel da avaliacao final, sem recalibracao.
-
-Executar na raiz do repositorio com Python 3.12:
-
-    py -3.12 -m de_ni.avaliacao_final_lotes_grandes --plano
-    py -3.12 -m de_ni.avaliacao_final_lotes_grandes --validar
-    py -3.12 -m de_ni.avaliacao_final_lotes_grandes --grupo rapidos --max-lotes 2
-    py -3.12 -m de_ni.avaliacao_final_lotes_grandes --grupo rapidos
-    py -3.12 -m de_ni.avaliacao_final_lotes_grandes --grupo pesados
-
-O pmed1 fica BLOQUEADO para novas execucoes ate a decisao metodologica
-sobre as arestas duplicadas. Para libera-lo apos a decisao registrada:
-
-    py -3.12 -m de_ni.avaliacao_final_lotes_grandes --grupo pmed1_rapidos --autorizar-pmed1
-    py -3.12 -m de_ni.avaliacao_final_lotes_grandes --grupo pmed1_pesados --autorizar-pmed1
-
-O modulo nao altera de_ni.experimentos, GRASP, ILS ou parametros.
-Executa sublotes automaticamente e reconhece resultados ja gravados.
-Se houver interrupcao, CSVs parciais sao preservados e somente as chaves
-faltantes sao executadas no proximo comando.
-"""
 from __future__ import annotations
 
 import argparse

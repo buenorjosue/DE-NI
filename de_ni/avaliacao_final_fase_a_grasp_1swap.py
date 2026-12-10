@@ -1,17 +1,3 @@
-"""DE-NI | Avaliacao final | Primeiro lote pre-registrado da Fase A.
-
-Cenario: pmed1. Metodos: GRASP First e Best. Perfis: compromisso e
-maior qualidade. Sementes: 2101..2110. Total de 40 execucoes.
-
-Executar NA RAIZ DO REPOSITORIO, em Python 3.12:
-
-    py -3.12 -m de_ni.avaliacao_final_fase_a_grasp_1swap --plano
-    py -3.12 -m de_ni.avaliacao_final_fase_a_grasp_1swap --validar
-    py -3.12 -m de_ni.avaliacao_final_fase_a_grasp_1swap pmed1_grasp_1swap_faseA
-
-Este modulo apenas orquestra a API existente de de_ni.experimentos.
-Nao altera os algoritmos nem seleciona parametros a partir dos resultados.
-"""
 from __future__ import annotations
 
 import argparse

@@ -1,11 +1,3 @@
-"""DE-NI | Atividade 4.3.1: analise descritiva do piloto de q do ILS.
-
-Uso:
-  py -3.12 -m de_ni.analisar_piloto_ils "CSV_1SWAP" "CSV_BASE" "CSV_2SWAP"
-
-Nao usa metodo exato nem executa novas buscas. Requer os tres lotes completos.
-"""
-
 import argparse
 import csv
 from collections import defaultdict

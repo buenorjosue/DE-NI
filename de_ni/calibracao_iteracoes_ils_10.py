@@ -1,14 +1,3 @@
-"""DE-NI | Atividade 4.4: piloto de 10 iteracoes do ILS.
-
-A partir da raiz do repositorio, no Python 3.12:
-    py -3.12 -m de_ni.calibracao_iteracoes_ils_10 --plano
-    py -3.12 -m de_ni.calibracao_iteracoes_ils_10 1swap_10_piloto
-
-O lote 2swap_10_piloto e apenas uma opcao para etapa posterior.
-Nenhum dos algoritmos e modificado por este modulo.
-As referencias de 5 iteracoes existentes nao serao repetidas.
-"""
-
 import argparse
 import hashlib
 import platform
